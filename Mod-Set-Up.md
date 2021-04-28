@@ -5,6 +5,6 @@ Flower Dance Fix works straight out-of-the-box- no set-up is required! However, 
 ## Dependencies
 Flower Dance Fix requires the following mods:
 * SMAPI by Pathoschild 
-Download from [Official Site](https://smapi.io/), [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/2400)
+(Download from [[Official Site]](https://smapi.io/), [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/2400))
 
 ## Compatible Mods
