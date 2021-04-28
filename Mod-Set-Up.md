@@ -1,0 +1,3 @@
+## Initial Set-Up
+
+Flower Dance Fix works straight out-of-the-box- no set-up is required! However, you may want to [configure the mod](https://github.com/elfuun1/FlowerDanceFix/wiki/Mod-Configuration) to better suit your needs or tastes. Other mods may provide additional assets for FDF to use, such as FDF-style spritesheets for custom NPCs or crowd animations- please see Additional Assets Installation for more information on how to install these, if the mod in question doesn't already.
