@@ -17,6 +17,7 @@
 [block repeats x28 for a total of 8400 ms]
 * Guys move up 2 pixels
 * Pause 300 ms
+[/block]
 
 * Guys move up 2 pixels
 * Girl animation part 1 (swish dress) + guy animation part 1 (bob up and down)
