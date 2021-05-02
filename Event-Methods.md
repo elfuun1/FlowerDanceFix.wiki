@@ -1,4 +1,3 @@
-## Purpose
 This wiki page exists to explain the original method targeted by FDF, and the modded method provided by FDF. It is used to answer some questions about the process, and also provide an outlet for [rubber duck debugging](https://en.wikipedia.org/wiki/Rubber_duck_debugging).
 
 ## Original Method
