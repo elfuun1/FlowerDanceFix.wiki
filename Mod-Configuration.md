@@ -28,7 +28,7 @@ For more information, see [Custom FDF Sprites](https://github.com/elfuun1/Flower
 ## Allow Non-Binary Dancers (WIP)
 * **If false (default):**
 Non-binary NPCs will not be eligible for selection for a dancer line.
-**If true:**
+* **If true:**
 
 For more information, see [Custom FDF Sprites](https://github.com/elfuun1/FlowerDanceFix/wiki/Custom-FDF-Sprites#custom-fdf-sprites).
 
