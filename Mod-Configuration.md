@@ -1,3 +1,5 @@
+Flower Dance Fix has several configuration settings. These can be changed by altering the data in the `Config.json` file in the mod folder, or in game if [https://www.nexusmods.com/stardewvalley/mods/5098](Generic Mod Config Menu) is installed. 
+
 ## NPCs Have Random Partners
 * **If false (default):**
 NPCs pairs are generated using a "Love Interest" pairing. NPCs will be paired up using the "Love Interest" value in their NPC disposition. NPCs will only be paired up using this method if they are mutual love interests (ie. both NPCs have each-other as a love interest value). Any NPCs without a valid, mutual love interest will be paired with the opposite sex at random.
