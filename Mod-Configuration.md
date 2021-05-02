@@ -15,18 +15,21 @@ Valid NPCs living anywhere are eligible to participate in the dance.
 NPCs will use their standard flower dance sprites found on their character sprite sheet- female dancers will use frames 40-47, and male dancers will use frames 44-47.
 * **If true:**
 NPCs will use custom flower dance sprite provided by FDF- dancers in the female line will use frames 0-7, and dancers in the male line will use frames 8-11.
+
 For more information, see [Custom FDF Sprites](https://github.com/elfuun1/FlowerDanceFix/wiki/Custom-FDF-Sprites#custom-fdf-sprites).
 
 ## Allow Mixed-Gendered Dance Lines (WIP)
 * **If false (default):**
 NPCs will dance in the line corresponding to their gender- female dancers will dance in the top line, and male dancers will dance in the bottom line. If non-binary dancers are valid (such that Allow Non-Binary Dancers = true, and FDF sprites exist for them), they will be assigned a dancer line at random.
 * **If true:**
+
 For more information, see [Custom FDF Sprites](https://github.com/elfuun1/FlowerDanceFix/wiki/Custom-FDF-Sprites#custom-fdf-sprites).
 
 ## Allow Non-Binary Dancers (WIP)
 * **If false (default):**
 Non-binary NPCs will not be eligible for selection for a dancer line.
 **If true:**
+
 For more information, see [Custom FDF Sprites](https://github.com/elfuun1/FlowerDanceFix/wiki/Custom-FDF-Sprites#custom-fdf-sprites).
 
 ## Maximum Dance Pairs (WIP)
@@ -40,4 +43,5 @@ A list of NPCs to be excluded from selection for a dancer line. To configure the
 "Spectator" NPCs will stand still and watch the flower dance in the coordinates specified by the map data.
 * **If true:**
 "Spectator" NPCs with custom FDF sprites (frames 12+) and event data describing their animations will perform animations while they watch the dance. This may shuffle NPCs around the event.
+
 For more information, see [Custom Crowd Animations](https://github.com/elfuun1/FlowerDanceFix/wiki/Custom-Crowd-Animations).
