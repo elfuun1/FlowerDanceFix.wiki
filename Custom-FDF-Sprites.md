@@ -1,4 +1,3 @@
-## Custom FDF Sprites
 Flower Dance Fix provides custom sprites for a handful of purposes:
 
 * Provides sprites for NPCs to dance in a line of the opposite gender
