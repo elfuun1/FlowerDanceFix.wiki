@@ -1,6 +1,6 @@
 ## NPCs Have Random Partners
 * **If false (default):**
-NPCs pairs are generated using the vanilla "Love Interest" pairing. Any NPCs without a valid love interest (all custom NPCs and any edited vanilla NPCs) will be paired with the opposite sex at random.
+NPCs pairs are generated using a "Love Interest" pairing. NPCs will be paired up using the "Love Interest" value in their NPC disposition. NPCs will only be paired up using this method if they are mutual love interests (ie. both NPCs have each-other as a love interest value). Any NPCs without a valid, mutual love interest will be paired with the opposite sex at random.
 * **If true:**
 NPCs are paired with the opposite sex at random.
 
@@ -29,8 +29,8 @@ Non-binary NPCs will not be eligible for selection for a dancer line.
 ## Maximum Dance Pairs (WIP)
 The maximum number of dancer that can be seen dancing.
 
-## NPC Blacklist (WIP)
-A list of NPCs to be excluded from selection for a dancer line.
+## NPC Blacklist
+A list of NPCs to be excluded from selection for a dancer line. To configure the blacklist, add the desired NPCs to the string, separated by a single forward slash "/", like so: "Maru/Shane/Emily"
 
 ## Use Custom FDF Crowd Animations (WIP)
 * **If false (default):**
