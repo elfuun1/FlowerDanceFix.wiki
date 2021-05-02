@@ -8,3 +8,6 @@ Flower Dance Fix requires the following mods:
 (Download from [[Official Site]](https://smapi.io/), [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/2400))
 
 ## Compatible Mods
+Flower Dance Fix is compatible with the following mods:
+* Generic Mod Config Menu by spacechase0 (Download from [[Official Site]](https://spacechase0.com/mods/stardew-valley/generic-mod-config-menu/), [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/5098))
+* Flower Dancing by Kelly2892 (Download from [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/8107)) 
