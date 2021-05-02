@@ -1,4 +1,4 @@
-Flower Dance Fix has several configuration settings. These can be changed by altering the data in the `Config.json` file in the mod folder, or in game if [https://www.nexusmods.com/stardewvalley/mods/5098](Generic Mod Config Menu) is installed. 
+Flower Dance Fix has several configuration settings. These can be changed by altering the data in the `Config.json` file in the mod folder, or in game if [Generic Mod Config Menu](https://www.nexusmods.com/stardewvalley/mods/5098) is installed.
 
 ## NPCs Have Random Partners
 * **If false (default):**
