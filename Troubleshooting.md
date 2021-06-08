@@ -4,7 +4,9 @@ Flower Dance Fix by default uses the same spritesheet and indices as the vanilla
 As I discover NPCs or spritesheet with incorrect Flower Dance sprites, I'll add them to a list here, and then reach out to the individual mod authors to let them know about the bug, and how to fix it. This list will be updated as quickly as possible after the mod is updated!
 
 Affected Mods Include:
-* 
+* Romancable Razmodius
+* Kim
+* Nikolai
 
 Working-As-Intended Mods Include:
 * Isla
