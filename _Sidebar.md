@@ -2,6 +2,7 @@
 * [Home](https://github.com/elfuun1/FlowerDanceFix/wiki)
 * [Mod Set-Up](https://github.com/elfuun1/FlowerDanceFix/wiki/Mod-Set-Up)
 * [Mod Configuration](https://github.com/elfuun1/FlowerDanceFix/wiki/Mod-Configuration)
+* [Troubleshooting](https://github.com/elfuun1/FlowerDanceFix/wiki/Troubleshooting)
 * [Incompatibilities](https://github.com/elfuun1/FlowerDanceFix/wiki/Incompatibilities)
 * [Version History](https://github.com/elfuun1/FlowerDanceFix/wiki/Version-History)
 
