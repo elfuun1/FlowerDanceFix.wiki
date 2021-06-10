@@ -6,7 +6,6 @@ As I discover NPCs or spritesheet with incorrect Flower Dance sprites, I'll add 
 Affected Mods Include:
 * Romancable Razmodius
 * Kim
-* Nikolai
 
 Working-As-Intended Mods Include:
 * Isla
@@ -19,3 +18,4 @@ Working-As-Intended Mods Include:
 * Lucikiel
 * Mike
 * Trent's Boarding House
+* Nikolai
