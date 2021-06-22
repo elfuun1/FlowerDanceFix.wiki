@@ -3,14 +3,24 @@ Flower Dance Fix by default uses the same spritesheet and indices as the vanilla
 
 As I discover NPCs or spritesheet with incorrect Flower Dance sprites, I'll add them to a list here, and then reach out to the individual mod authors to let them know about the bug, and how to fix it. This list will be updated as quickly as possible after the mod is updated!
 
-### Affected Mods
+### Affected Mods and Retextures
 * Romancable Razmodius (Wizard)
 * Kim [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/6486) by ExnoticE (Kim)
 * Abandoned Bride [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/6471) by SYS (Abandoned Bride)
-* Cotton The Sweetest Shopkeeper [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/8097) by AcidHeartmus
+* Cotton The Sweetest Shopkeeper [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/8097) by AcidHeartmus (Cotton)
 * Denver [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/4594) by balverines (Denver (male), Denver (female))
+* Cecilia [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/6246) by balverines (Cecilia)
+* Blanche [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/6469) by MIDI (Blanche)
+* Wilford [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/7313) by FloranceBless (Wilford)
+* Delores [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/5510) by blaaze6 (Delores)
+* Soli [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/8254) by Mr_Bob (Soli)
+* Lunna - Astray in Stardew Valley by Rafseazz (Bianka, Raphael) **PARTIALLY WORKING**
+* Sorren [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/4040) by annachibi (Sorren)
 
-### Working-As-Intended Mods
+* Seasonal Villager Outfits [Nexus] by Various Contributors () **PARTIALLY WORKING**
+
+
+### Working-As-Intended Mods and Retextures
 * Isla [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/6931) by PaperNautilus (Isla)
 * Juliet & Jessie [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/6398) by Lemurkat (Juliet, Jessie)
 * Jasper [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/5599) by Lemurkat (Jasper)
@@ -18,13 +28,19 @@ As I discover NPCs or spritesheet with incorrect Flower Dance sprites, I'll add 
 * Nagito [[ModDrop]](https://www.moddrop.com/stardew-valley/mods/805290-nagito-custom-npc) by Lavender (Nagito)
 * Stardew Valley Expanded [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/3753) by FlashShifter (Oliva, Victor, Claire, Sophia)
 * Ridgeside Village [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/7286) by Rafseazz and the RSV Council (Alissa, Corine, Flor, Maddie, Ysabelle, Ian, Jeric, Kenneth, Phillip, Shiro)
-* Lunna - Astray in Stardew Valley [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/6626) by Rafseazz (Lunna)
+* Lunna - Astray in Stardew Valley [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/6626) by Rafseazz (Lunna) **PARTIALLY WORKING**
 * Aspen [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/6754) by Invatorzen (Aspen)
 * Chelsea [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/8643) by Eshadow37 (Chelsea)
 * Lucikiel [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/6307) by Arknir (Lucikiel)
 * College Boy Mike [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/6288) by SYS (Mike)
 * Boarding House and Bus Stop Expansion [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/4120) by TrentXV (Sheila, Gregory)
 * Nikolai [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/4882) by Fellowclown (Nikolai)
+* Lyell [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/4499) by Fellowclown (Lyell)
+* John [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/4500) by Fellowclown (John)
 * Toshinori [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/6617) by AeolianMode (Toshinori)
 * Zoro [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/6316) by EmpressKimi (Zoro)
 * Shiko [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/3732) by Papaya (Shiko)
+* Riley [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/5811) by EssGee (Riley)
+* OpenFire [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/7078) by firecherno (OpenFire)
+
+* Seasonal Villager Outfits [Nexus] by Various Contributors (Sam, Harvey, Elliott) **PARTIALLY WORKING**
