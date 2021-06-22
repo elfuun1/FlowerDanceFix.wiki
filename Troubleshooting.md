@@ -6,7 +6,6 @@ As I discover NPCs or spritesheet with incorrect Flower Dance sprites, I'll add 
 ### Affected Mods and Retextures
 * Romancable Razmodius (Wizard)
 * Kim [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/6486) by ExnoticE (Kim)
-* Abandoned Bride [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/6471) by SYS (Abandoned Bride)
 * Cotton The Sweetest Shopkeeper [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/8097) by AcidHeartmus (Cotton)
 * Denver [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/4594) by balverines (Denver (male), Denver (female))
 * Cecilia [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/6246) by balverines (Cecilia)
@@ -43,5 +42,6 @@ As I discover NPCs or spritesheet with incorrect Flower Dance sprites, I'll add 
 * Shiko [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/3732) by Papaya (Shiko)
 * Riley [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/5811) by EssGee (Riley)
 * OpenFire [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/7078) by firecherno (OpenFire)
+* Abandoned Bride [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/6471) by SYS (Abandoned Bride)
 
 * Seasonal Villager Outfits [Nexus] by Various Contributors (Sam, Harvey, Elliott) **PARTIALLY WORKING**
