@@ -16,6 +16,7 @@ As I discover NPCs or spritesheet with incorrect Flower Dance sprites, I'll add 
 * Soli [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/8254) by Mr_Bob (Soli)
 * Lunna - Astray in Stardew Valley by Rafseazz (Bianka, Raphael) **PARTIALLY WORKING**
 * Sorren [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/4040) by annachibi (Sorren)
+* Jade [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/5559) by Malic (Jade)
 
 * Seasonal Villager Outfits [Nexus] by Various Contributors () **PARTIALLY WORKING**
 
