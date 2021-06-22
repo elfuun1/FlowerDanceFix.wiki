@@ -47,3 +47,8 @@ A list of NPCs to be excluded from selection for a dancer line. To configure the
 "Spectator" NPCs with custom FDF sprites (frames 12+) and event data describing their animations will perform animations while they watch the dance. This may shuffle NPCs around the event.
 
 For more information, see [Custom Crowd Animations](https://github.com/elfuun1/FlowerDanceFix/wiki/Custom-Crowd-Animations).
+
+## Suggest Configurations for Certain Mods
+Some mods have NPCs that may be datable, but should not be present in at the flower dance until a specific time during their plot. It is highly suggested that you add the following NPCs to your FDF NPC Blacklist until the point at which it would make sense for them to dance:
+
+ * Abandoned Bride [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/6471) by SYS - **Add "Aurelia" to the NPC Blacklist**
