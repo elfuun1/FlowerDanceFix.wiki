@@ -51,4 +51,5 @@ For more information, see [Custom Crowd Animations](https://github.com/elfuun1/F
 ## Suggest Configurations for Certain Mods
 Some mods have NPCs that may be datable, but should not be present in at the flower dance until a specific time during their plot. It is highly suggested that you add the following NPCs to your FDF NPC Blacklist until the point at which it would make sense for them to dance:
 
- * Abandoned Bride [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/6471) by SYS - **Add "Aurelia" to the NPC Blacklist**
+ * Abandoned Bride [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/6471) by SYS - **Add "Aurelia" to the NPC Blacklist until she is properly introduced**
+ * Lunna- Astray in Stardew Valley [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/6626) by Rafseazz - **Add "Raphael" and "Bianka" to the NPC Blacklist until they are properly introduced**
