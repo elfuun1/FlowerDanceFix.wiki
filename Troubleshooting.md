@@ -16,7 +16,6 @@ As I discover NPCs or spritesheet with incorrect Flower Dance sprites, I'll add 
 * Wilford [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/7313) by FloranceBless (Wilford)
 * Delores [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/5510) by blaaze6 (Delores)
 * Soli [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/8254) by Mr_Bob (Soli)
-* Lunna - Astray in Stardew Valley by Rafseazz (Bianka, Raphael) **PARTIALLY WORKING**
 * Sorren [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/4040) by annachibi (Sorren)
 * Jade [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/5559) by Malic (Jade)
 
@@ -31,7 +30,7 @@ As I discover NPCs or spritesheet with incorrect Flower Dance sprites, I'll add 
 * Nagito [[ModDrop]](https://www.moddrop.com/stardew-valley/mods/805290-nagito-custom-npc) by Lavender (Nagito)
 * Stardew Valley Expanded [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/3753) by FlashShifter (Oliva, Victor, Claire, Sophia)
 * Ridgeside Village [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/7286) by Rafseazz and the RSV Council (Alissa, Corine, Flor, Maddie, Ysabelle, Ian, Jeric, Kenneth, Phillip, Shiro)
-* Lunna - Astray in Stardew Valley [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/6626) by Rafseazz (Lunna) **PARTIALLY WORKING**
+* Lunna - Astray in Stardew Valley [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/6626) by Rafseazz (Lunna, Raphael, Bianka)
 * Aspen [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/6754) by Invatorzen (Aspen)
 * Chelsea [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/8643) by Eshadow37 (Chelsea)
 * Lucikiel [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/6307) by Arknir (Lucikiel)
