@@ -19,7 +19,7 @@ As I discover NPCs or spritesheet with incorrect Flower Dance sprites, I'll add 
 * Sorren [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/4040) by annachibi (Sorren)
 * Jade [[ModDrop]](https://www.moddrop.com/stardew-valley/mods/772846-jade-npc) [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/5559) by Malic (Jade)
 
-* Seasonal Villager Outfits [Nexus] by Various Contributors () **PARTIALLY WORKING**
+* Seasonal Villager Outfits ~~[Nexus]~~ by Various Contributors () **PARTIALLY WORKING**
 
 
 ### Working-As-Intended Mods and Retextures
@@ -46,4 +46,4 @@ As I discover NPCs or spritesheet with incorrect Flower Dance sprites, I'll add 
 * OpenFire [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/7078) by firecherno (OpenFire)
 * Abandoned Bride [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/6471) by SYS (Abandoned Bride)
 
-* Seasonal Villager Outfits [Nexus] by Various Contributors (Sam, Harvey, Elliott) **PARTIALLY WORKING**
+* Seasonal Villager Outfits ~~[Nexus]~~ by Various Contributors (Sam, Harvey, Elliott) **PARTIALLY WORKING**
