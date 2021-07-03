@@ -17,7 +17,7 @@ As I discover NPCs or spritesheet with incorrect Flower Dance sprites, I'll add 
 * Delores [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/5510) by blaaze6 (Delores)
 * Soli [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/8254) by Mr_Bob (Soli)
 * Sorren [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/4040) by annachibi (Sorren)
-* Jade [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/5559) by Malic (Jade)
+* Jade [[ModDrop]](https://www.moddrop.com/stardew-valley/mods/772846-jade-npc) [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/5559) by Malic (Jade)
 
 * Seasonal Villager Outfits [Nexus] by Various Contributors () **PARTIALLY WORKING**
 
@@ -28,7 +28,7 @@ As I discover NPCs or spritesheet with incorrect Flower Dance sprites, I'll add 
 * Jasper [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/5599) by Lemurkat (Jasper)
 * East Scarpe [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/5787) by Lemurkat (Aideen)
 * Nagito [[ModDrop]](https://www.moddrop.com/stardew-valley/mods/805290-nagito-custom-npc) by Lavender (Nagito)
-* Stardew Valley Expanded [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/3753) by FlashShifter (Oliva, Victor, Claire, Sophia)
+* Stardew Valley Expanded [[ModDrop]](https://www.moddrop.com/stardew-valley/mods/833179-stardew-valley-expanded) [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/3753) by FlashShifter (Oliva, Victor, Claire, Sophia)
 * Ridgeside Village [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/7286) by Rafseazz and the RSV Council (Alissa, Corine, Flor, Maddie, Ysabelle, Ian, Jeric, Kenneth, Phillip, Shiro)
 * Lunna - Astray in Stardew Valley [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/6626) by Rafseazz (Lunna, Raphael, Bianka)
 * Aspen [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/6754) by Invatorzen (Aspen)
@@ -36,9 +36,9 @@ As I discover NPCs or spritesheet with incorrect Flower Dance sprites, I'll add 
 * Lucikiel [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/6307) by Arknir (Lucikiel)
 * College Boy Mike [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/6288) by SYS (Mike)
 * Boarding House and Bus Stop Expansion [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/4120) by TrentXV (Sheila, Gregory)
-* Nikolai [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/4882) by Fellowclown (Nikolai)
-* Lyell [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/4499) by Fellowclown (Lyell)
-* John [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/4500) by Fellowclown (John)
+* Nikolai [[ModDrop]](https://www.moddrop.com/stardew-valley/mods/835073-custom-npc-nikolai) [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/4882) by Fellowclown (Nikolai)
+* Lyell [[ModDrop]](https://www.moddrop.com/stardew-valley/mods/756287-custom-npc-lyell) [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/4499) by Fellowclown (Lyell)
+* John [[ModDrop]](https://www.moddrop.com/stardew-valley/mods/835072-custom-npc-john) [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/4500) by Fellowclown (John)
 * Toshinori [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/6617) by AeolianMode (Toshinori)
 * Zoro [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/6316) by EmpressKimi (Zoro)
 * Shiko [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/3732) by Papaya (Shiko)
