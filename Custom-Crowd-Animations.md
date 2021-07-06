@@ -1,29 +1,4 @@
-## Custom Crowd Animations
-
-Flower Dance Fix can insert custom animations into the flower dance event commands. These custom animations are performed by the NPCs spectating the dance. Datable NPCs that _can_ be selected for the dance, but are not selected to dance, are capable of performing animations during the dance like any other NPC. 
-
-## Creating Crowd Animations
-
-Animations are read by FDF from the `animations.json` file provided by modpacks, which determine the different components for the animation sequences performed by the NPCs. This json file can contain multiple animations sequences. Each animation sequence uses the following properties:
-
-| Property |Input Type| Description |
-|:-----|:------|:---|
-|`NPC`|string|Name of the NPC being animated.|
-|`Title`|string|Title of the animation sequence. Used in config files.|
-|`ShowFrame`|int|Static frame shown during the event fade-in, before music starts.|
-|`AnimationBlock1`||First animation that plays during the flower dance.|
-|`AnimationBlock2`||Second animation that plays during the flower dance.|
-|`AnimationBlock3`||Third animation that plays during the flower dance.|
-|`StopAnimationFrame`|int|Static frame shown after the flower dance finishes, until the event fade-out|
-
-The various animation blocks have additional properties:
-
-| Property |Input Type| Description |
-|:---|:---|:---|
-|`AnimationFrames`|int[]|An array of the animation frames in order.|
-|`Duration`|int|The duration of the animation, in ticks.|
-|`Loop`|bool|Causes the animation to loop at the end of it's duration.|
-|`Flip`|bool|Causes the frames to be mirrored along the vertical axis.|
+Flower Dance Fix can insert custom animations into the flower dance event commands. These custom animations are performed by the NPCs spectating the dance. Datable NPCs that _can_ be selected for the dance, but are not selected to dance, are capable of performing animations during the dance like any other NPC.
 
 ## Main Event (FDF) Event Code Breakdown
 
@@ -48,8 +23,86 @@ Event code can be inserted by content pack at the bolded "blocks". These "blocks
 * **Generated Animation Block 1** - NPCs in the female dance line bob and swish their skirts in time to the music (Vanilla frames 43 41 43 42 / FDF frames 3 1 3 2). NPCs in the male dance line bob up and down in time to the music (Vanilla frames 44 45 / FDF frames 8 9). The audience does nothing. Custom animation for the audience can be inserted here, including custom animations for unselected datable NPCs, which will be over-written if the NPC is selected to dance.
 * **Generated Animation Block 2** - NPCs in the female dance line walk in-place in time to the music (Vanilla frames 44 45 / FDF frames 4 5). NPCs in the male dance line walk towards the female dance line in time to the music (Vanilla frames 46 47 / FDF frames 10 11). The audience does nothing. Custom animation for the audience can be inserted here, including custom animations for unselected datable NPCs, which will be over-written if the NPC is selected to dance.
 * **Generated Animation Block 3** - NPCs in the female dance wave their arms in the air in time to the music (Vanilla frames 46 47 / FDF frames 6 7). NPCs in the male dance line bob up and down in time to the music (Vanilla frames 44 45 / FDF frames 8 9). The audience does nothing. Custom animation for the audience can be inserted here, including custom animations for unselected datable NPCs, which will be over-written if the NPC is selected to dance.
-* **Generated Stop-Animation Block** - All NPCs stop animating and display a specific static frame. Dancers in the female dance line stand up straight with their arms in the air (Vanilla frame 46 / FDF frame 6). Dancers in the male dance line stand up straight with their arms at their side (Vanilla frame 40 / FDF frame 8). Custom animation for the audience can stopped here and show a specific frame, including custom animations for unselected datable NPCs, which will be over-written if the NPC is selected to dance.
+* **Generated Stop-Animation Block** - All NPCs stop animating and display a specific static frame. Dancers in the female dance line stand up straight with their arms in the air (Vanilla frame 46 / FDF frame 6). Dancers in the male dance line stand up straight with their arms at their side (Vanilla frame 40 / FDF frame 8). Custom animation for the audience can stopped here and show a specific frame, including custom animations for unselected datable NPCs, which will be over-written if the NPC is selected to dance. 
 
+## Creating Crowd Animations
 
+Animations are read by FDF from the `animations.json` file provided by modpacks, which determine the different components for the animation sequences performed by the NPCs. This json file can contain multiple animations sequences. Each animation sequence uses the following properties:
 
+| Property |Input Type| Description |
+|:-----|:------|:---|
+|`NPC`|string|Name of the NPC being animated.|
+|`Title`|string|Title of the animation sequence. Used in config files.|
+|`Warp`||WIP|
+|`ShowFrame`|int|Static frame shown during the event fade-in, before music starts.|
+|`AnimationBlock1`||First animation that plays during the flower dance.|
+|`AnimationBlock2`||Second animation that plays during the flower dance.|
+|`AnimationBlock3`||Third animation that plays during the flower dance.|
+|`StopAnimationFrame`|int|Static frame shown after the flower dance finishes, until the event fade-out|
 
+The various animation blocks have additional properties:
+
+| Property |Input Type| Description |
+|:---|:---|:---|
+|`AnimationFrames`|int[]|An array of the animation frames in order.|
+|`Duration`|int|The duration of the animation, in ticks.|
+|`Loop`|bool|Causes the animation to loop at the end of it's duration.|
+|`Flip`|bool|Causes the frames to be mirrored along the vertical axis.|
+
+## Example Animation.json
+
+This is a sample animation sequence bundled with FDF that causes Jas and Vincent to dance with each other in the audience of the flower dance.
+
+```json
+[
+  {
+    "NPC": "Jas",
+    "Title": "Dance with Vincent",
+    "ShowFrame": 0,
+    "AnimationBlock1": {
+      "AnimationFrames": [3, 1, 3, 2],
+      "Duration": "",
+      "Loop": true,
+      "Flip": false
+    },
+    "AnimationBlock2": {
+      "AnimationFrames": [6, 7],
+      "Duration": "",
+      "Loop": true,
+      "Flip": false
+    },
+    "AnimationBlock3": {
+      "AnimationFrames": [3, 1, 3, 2],
+      "Duration": "",
+      "Loop": true,
+      "Flip": false
+    },
+    "StopAnimationFrame": 0
+  },
+
+  {
+    "NPC": "Vincent",
+    "Title": "Dance with Jas",
+    "ShowFrame": 0,
+    "AnimationBlock1": {
+      "AnimationFrames": [0, 1],
+      "Duration": "",
+      "Loop": true,
+      "Flip": false
+    },
+    "AnimationBlock2": {
+      "AnimationFrames": [2, 3],
+      "Duration": "",
+      "Loop": true,
+      "Flip": false
+    },
+    "AnimationBlock3": {
+      "AnimationFrames": [0, 1],
+      "Duration": "",
+      "Loop": true,
+      "Flip": false
+    },
+    "StopAnimationFrame": 0
+  }
+]
+```
