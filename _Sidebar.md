@@ -8,7 +8,6 @@
 
 # For Mod Authors
 * [Event Methods](https://github.com/elfuun1/FlowerDanceFix/wiki/Event-Methods)
-* [API Documentation](https://github.com/elfuun1/FlowerDanceFix/wiki/API-Documentation-(For-Mod-Authors))
 * [Creating a FDF Content Pack](https://github.com/elfuun1/FlowerDanceFix/wiki/Creating-a-FDF-Content-Pack)
 * [Custom FDF Sprites](https://github.com/elfuun1/FlowerDanceFix/wiki/Custom-FDF-Sprites)
 * [Custom Crowd Animations](https://github.com/elfuun1/FlowerDanceFix/wiki/Custom-Crowd-Animations)
