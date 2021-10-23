@@ -7,8 +7,8 @@ Flower Dance Fix by default uses the same spritesheet and indices as the vanilla
 As I discover NPCs or spritesheet with incorrect Flower Dance sprites, I'll add them to a list here, and then reach out to the individual mod authors to let them know about the bug, and how to fix it. This list will be updated as quickly as possible after the mod is updated!
 
 ### Affected Mods and Retextures
-* Romancable Razmodius (Wizard)
-* Diverse Stardew Valley for Romancable Razmodius [[ModDrop]](https://www.moddrop.com/stardew-valley/mods/580603-diverse-stardew-valley-dsv-seasonal) by the DSV Team (Retexture- Wizard)
+* Romancable Razmodius [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/3073) by WerewolfMaster (Wizard)
+  * Diverse Stardew Valley for Romancable Razmodius [[ModDrop]](https://www.moddrop.com/stardew-valley/mods/580603-diverse-stardew-valley-dsv-seasonal) by the DSV Team (Retexture- Wizard)
 * Kim [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/6486) by ExnoticE (Kim)
 * Cotton The Sweetest Shopkeeper [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/8097) by AcidHeartmus (Cotton)
 * Denver [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/4594) by balverines (Denver (male), Denver (female))
