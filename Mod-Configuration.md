@@ -53,3 +53,5 @@ Some mods have NPCs that may be datable, but should not be present in at the flo
 
  * Abandoned Bride [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/6471) by SYS - **Add "Aurelia" to the NPC Blacklist until she is properly introduced**
  * Lunna- Astray in Stardew Valley [[Nexus]](https://www.nexusmods.com/stardewvalley/mods/6626) by Rafseazz - **Add "Raphael" and "Bianka" to the NPC Blacklist until they are properly introduced**
+
+In an upcoming version of FDF, it will become possible for NPCs to be pre-configured to be excluded from selection until certain conditions are met.
