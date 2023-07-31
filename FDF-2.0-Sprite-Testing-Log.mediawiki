@@ -7,11 +7,7 @@
 {|
 |+ Caption text
 |-
-! Mod !! Version !! NPC !! Working? !! Fix !! Date Tested !!
+! Mod !! Version !! NPC !! Working? !! Fix !! Date Tested
 |-
-| Example || Example || Example
-|-
-| Example || Example || Example
-|-
-| Example || Example || Example
+| SVE || 1.14.24 || Sophia || True || N/a || 30/07/2023
 |}
