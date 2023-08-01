@@ -1,3 +1,4 @@
+A testing log of custom NPCs and custom spritesheets for compatibility with FDF 2.0. May contain spoilers for mods.
 
 |Mod|Version|NPC|Working?|Fix|Date Tested|Notes|
 |---|---|---|---|---|---|---|
