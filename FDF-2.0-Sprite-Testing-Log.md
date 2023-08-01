@@ -60,6 +60,19 @@ See the [East Scarp Wiki](https://eastscarp.fandom.com/wiki/East_Scarp_Wiki) for
 The following custom spritesheets for this mod have been tested for FDF compatibility:
 * [Seasonal Cute Characters for East Scarp](https://www.nexusmods.com/stardewvalley/mods/16045) [(jump to FDF compat notes)](https://github.com/elfuun1/FlowerDanceFix/wiki/FDF-2.0-Sprite-Testing-Log#seasonal-cute-characters-for-east-scarp)
 
+## Downtown Zuzu
+|Mod|Version|Author|NPC|Working?|Fix|Date Tested|Notes|
+|---|---|---|---|---|---|---|---|
+|[Downtown Zuzu](https://www.nexusmods.com/stardewvalley/mods/8587)|?|HarvzBack + DZ Team|npc|?|?|?|?|
+
+## Lizzie's Mods for Stardew Valley (Softon/Fostoria/Family Ties)
+|Mod|Version|Author|NPC|Working?|Fix|Date Tested|Notes|
+|---|---|---|---|---|---|---|---|
+|[Softon](https://www.nexusmods.com/stardewvalley/mods/11666)|?|author|npc|?|?|?|?|
+|[Fostoria](https://www.nexusmods.com/stardewvalley/mods/11478)|?|author|npc|?|?|?|?|
+
+See the [Lizzie's Mods for Stardew Valley Wiki](https://www.stoffton.com/index.php?title=Lizzie%27s_Mods_for_Stardew_Valley) for more details on these datable NPCs.
+
 # Custom NPCs
 |Mod|Version|Author|NPC|Working?|Fix|Date Tested|Notes|
 |---|---|---|---|---|---|---|---|
