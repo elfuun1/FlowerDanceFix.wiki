@@ -1,7 +1,7 @@
 A testing log of custom NPCs and custom spritesheets for compatibility with FDF 2.0. May contain spoilers for mods.
 
 # Expansions and Custom NPCs
-
+## Stardew Valley Expanded
 |Mod|Version|Grouping|Author|NPC|Working?|Fix|Date Tested|Notes|
 |---|---|---|---|---|---|---|---|---|
 |[Stardew Valley Expanded](https://www.nexusmods.com/stardewvalley/mods/3753)|1.14.24|SVE|SVE Team|Sophia|True|N/a|30/07/2023|N/a|
@@ -10,6 +10,10 @@ A testing log of custom NPCs and custom spritesheets for compatibility with FDF 
 |[Stardew Valley Expanded](https://www.nexusmods.com/stardewvalley/mods/3753)|1.14.24|SVE|SVE Team|Claire|?|?|?|Locked datable behind storyline|
 |[Stardew Valley Expanded](https://www.nexusmods.com/stardewvalley/mods/3753)|1.14.24|SVE|SVE Team|Magnus Rasmodius|?|?|?|?|
 |[Stardew Valley Expanded](https://www.nexusmods.com/stardewvalley/mods/3753)|1.14.24|SVE|SVE Team|Lance|?|?|?|Locked datable behind storyline|
+
+## Ridgeside Village
+|Mod|Version|Grouping|Author|NPC|Working?|Fix|Date Tested|Notes|
+|---|---|---|---|---|---|---|---|---|
 |[Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/7286)|2.4.1|RSV|RSV Team|Ian|True|N/a|31/07/2023|N/a|
 |[Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/7286)|2.4.1|RSV|RSV Team|Jeric|True|N/a|31/07/2023|N/a|
 |[Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/7286)|2.4.1|RSV|RSV Team|Kenneth|True|N/a|31/07/2023|N/a|
@@ -30,6 +34,10 @@ A testing log of custom NPCs and custom spritesheets for compatibility with FDF 
 |[Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/7286)|2.4.1|RSV|RSV Team|Jio|True|N/a|31/07/2023|Locked datable behind storyline|
 |[Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/7286)|2.4.1|RSV|RSV Team|Paula|True|N/a|31/07/2023|Locked datable behind storyline|
 |[Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/7286)|2.4.1|RSV|RSV Team|Zayne|True|N/a|31/07/2023|Locked datable behind storyline|
+
+## East Scarp
+|Mod|Version|Grouping|Author|NPC|Working?|Fix|Date Tested|Notes|
+|---|---|---|---|---|---|---|---|---|
 |[East Scarp](https://www.nexusmods.com/stardewvalley/mods/5787)|2.3.6|ES|Lemurkat|Aideen|?|?|?|?|
 |[Never Ending Adventure - NPC Mateo](https://www.nexusmods.com/stardewvalley/mods/12369)|1.7.0|ES|FellowClown|Barron|?|?|?|?|
 |[Travelling Dreamer](https://www.nexusmods.com/stardewvalley/mods/15881)|1.9.4|ES|DestyNova|Mateo|?|?|?|?|
