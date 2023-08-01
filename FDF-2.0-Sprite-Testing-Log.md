@@ -85,7 +85,7 @@ The following custom spritesheets for this mod have been tested for FDF compatib
 |[Ran's Harvest Goddess](https://www.nexusmods.com/stardewvalley/mods/2969)|?|?|?|?|?|?|?|
 |[Paul the Optometrist - a New NPC](https://www.nexusmods.com/stardewvalley/mods/3414)|?|?|?|?|?|?|?|
 |[Razolyn the Magnificent - Now Marriageable- Wizard Replacement](https://www.nexusmods.com/stardewvalley/mods/2898)|?|?|?|?|?|?|?|
-|[Custom NPC - Riley][(https://www.nexusmods.com/stardewvalley/mods/2969](https://www.nexusmods.com/stardewvalley/mods/5811))|?|?|?|?|?|?|?|
+|[Custom NPC - Riley](https://www.nexusmods.com/stardewvalley/mods/5811))|?|?|?|?|?|?|?|
 |[The Twlight Traveller-Custom NPC (API)](https://www.nexusmods.com/stardewvalley/mods/8158)|?|?|?|?|?|?|?|
 |[Isla - Custom NPC](https://www.nexusmods.com/stardewvalley/mods/6931)|?|?|?|?|?|?|?|
 |[Custom NPC Carnelian](https://www.nexusmods.com/stardewvalley/mods/7201)|?|?|?|?|?|?|?|
