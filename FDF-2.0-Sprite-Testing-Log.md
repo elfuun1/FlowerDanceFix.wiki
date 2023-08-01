@@ -65,6 +65,8 @@ The following custom spritesheets for this mod have been tested for FDF compatib
 |---|---|---|---|---|---|---|---|
 |[Downtown Zuzu](https://www.nexusmods.com/stardewvalley/mods/8587)|?|HarvzBack + DZ Team|npc|?|?|?|?|
 
+See the [Downtown Zuzu Wiki](https://downtownzuzu.miraheze.org/wiki/Main_Page) for more details on these datable NPCs.
+
 ## Lizzie's Mods for Stardew Valley (Softon/Fostoria/Family Ties)
 |Mod|Version|Author|NPC|Working?|Fix|Date Tested|Notes|
 |---|---|---|---|---|---|---|---|
