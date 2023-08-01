@@ -13,6 +13,10 @@ A testing log of custom NPCs and custom spritesheets for compatibility with FDF 
 
 See the [Stardew Valley Expanded Wiki](https://stardew-valley-expanded.fandom.com/wiki/Stardew_Valley_Expanded_Wiki) for more details on these datable NPCs.
 
+The following custom spritesheets for this mod have been tested for FDF compatibility:
+* [Seasonal Outfits for SVE (Vanilla Style)](https://www.nexusmods.com/stardewvalley/mods/5975) [(jump to FDF compat notes)](https://github.com/elfuun1/FlowerDanceFix/wiki/FDF-2.0-Sprite-Testing-Log#seasonal-outfits-for-sve-vanilla-style)
+* [Seasonal Outfits - Slightly Cuter Aesthetic for SVE](https://www.nexusmods.com/stardewvalley/mods/5969) [(jump to FDF compat notes)](https://github.com/elfuun1/FlowerDanceFix/wiki/FDF-2.0-Sprite-Testing-Log#seasonal-outfits---slightly-cuter-aesthetic-for-sve)
+
 ## Ridgeside Village
 |Mod|Version|Author|NPC|Working?|Fix|Date Tested|Notes|
 |---|---|---|---|---|---|---|---|
@@ -103,12 +107,16 @@ See the [East Scarp Wiki](https://eastscarp.fandom.com/wiki/East_Scarp_Wiki) for
 |[Seasonal Outfits for SVE (Vanilla Style)](https://www.nexusmods.com/stardewvalley/mods/5975)|1.7.2|Poltergeister & Tanpoponoko|SVE|Magnus Rasmodius|?|?|?|N/a|
 |[Seasonal Outfits for SVE (Vanilla Style)](https://www.nexusmods.com/stardewvalley/mods/5975)|1.7.2|Poltergeister & Tanpoponoko|SVE|Lance|?|?|?|N/a|
 
+Requires [Stardew Valley Expanded](https://www.nexusmods.com/stardewvalley/mods/3753).
+
 ## Seasonal Outfits - Slightly Cuter Aesthetic for SVE
 |Mod|Version|Author|Parent Mod|NPC|Working?|Fix|Date Tested|Notes|
 |---|---|---|---|---|---|---|---|---|
-|[Seasonal Outfits - Slightly Cuter Aesthetic for SVE](https://www.nexusmods.com/stardewvalley/mods/5969)|1.7.2|Poltergeister|SVE|Sophia|?|?|?|N/a|
-|[Seasonal Outfits - Slightly Cuter Aesthetic for SVE](https://www.nexusmods.com/stardewvalley/mods/5969)|1.7.2|Poltergeister|SVE|Olivia|?|?|?|N/a|
-|[Seasonal Outfits - Slightly Cuter Aesthetic for SVE](https://www.nexusmods.com/stardewvalley/mods/5969)|1.7.2|Poltergeister|SVE|Victor|?|?|?|N/a|
-|[Seasonal Outfits - Slightly Cuter Aesthetic for SVE](https://www.nexusmods.com/stardewvalley/mods/5969)|1.7.2|Poltergeister|SVE|Claire|?|?|?|Locked datable behind storyline|
-|[Seasonal Outfits - Slightly Cuter Aesthetic for SVE](https://www.nexusmods.com/stardewvalley/mods/5969)|1.7.2|Poltergeister|SVE|Magnus Rasmodius|?|?|?|N/a|
-|[Seasonal Outfits - Slightly Cuter Aesthetic for SVE](https://www.nexusmods.com/stardewvalley/mods/5969)|1.7.2|Poltergeister|SVE|Lance|?|?|?|N/a|
+|[Seasonal Outfits - Slightly Cuter Aesthetic for SVE](https://www.nexusmods.com/stardewvalley/mods/5969)|2.3.4|Poltergeister|SVE|Sophia|?|?|?|N/a|
+|[Seasonal Outfits - Slightly Cuter Aesthetic for SVE](https://www.nexusmods.com/stardewvalley/mods/5969)|2.3.4|Poltergeister|SVE|Olivia|?|?|?|N/a|
+|[Seasonal Outfits - Slightly Cuter Aesthetic for SVE](https://www.nexusmods.com/stardewvalley/mods/5969)|2.3.4|Poltergeister|SVE|Victor|?|?|?|N/a|
+|[Seasonal Outfits - Slightly Cuter Aesthetic for SVE](https://www.nexusmods.com/stardewvalley/mods/5969)|2.3.4|Poltergeister|SVE|Claire|?|?|?|Locked datable behind storyline|
+|[Seasonal Outfits - Slightly Cuter Aesthetic for SVE](https://www.nexusmods.com/stardewvalley/mods/5969)|2.3.4|Poltergeister|SVE|Magnus Rasmodius|?|?|?|N/a|
+|[Seasonal Outfits - Slightly Cuter Aesthetic for SVE](https://www.nexusmods.com/stardewvalley/mods/5969)|2.3.4|Poltergeister|SVE|Lance|?|?|?|N/a|
+
+Requires [Stardew Valley Expanded](https://www.nexusmods.com/stardewvalley/mods/3753).
