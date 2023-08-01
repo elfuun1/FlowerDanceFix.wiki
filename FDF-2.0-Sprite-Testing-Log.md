@@ -58,7 +58,7 @@ See the [Ridgeside Village Wiki](https://ridgeside.fandom.com/wiki/Ridgeside_Vil
 See the [East Scarp Wiki](https://eastscarp.fandom.com/wiki/East_Scarp_Wiki) for more details on these datable NPCs.
 
 The following custom spritesheets for this mod have been tested for FDF compatibility:
-* [Seasonal Outfits for SVE (Vanilla Style)](https://www.nexusmods.com/stardewvalley/mods/5975) [(jump to FDF compat notes)](blep)
+* [Seasonal Cute Characters for East Scarp](https://www.nexusmods.com/stardewvalley/mods/16045) [(jump to FDF compat notes)](https://github.com/elfuun1/FlowerDanceFix/wiki/FDF-2.0-Sprite-Testing-Log#seasonal-cute-characters-for-east-scarp)
 
 # Custom NPCs
 |Mod|Version|Author|NPC|Working?|Fix|Date Tested|Notes|
@@ -133,4 +133,4 @@ Requires [Stardew Valley Expanded](https://www.nexusmods.com/stardewvalley/mods/
 |[Seasonal Cute Characters for East Scarp](https://www.nexusmods.com/stardewvalley/mods/16045)|1.0.1|Poltergeister|ES|Juliet|?|?|?|Optional file for download|
 |[Seasonal Cute Characters for East Scarp](https://www.nexusmods.com/stardewvalley/mods/16045)|1.0.0|Poltergeister|ES|Jasper|?|?|?|Optional file for download|
 
-Requires [East Scarp](https://www.nexusmods.com/stardewvalley/mods/5787. Juliet requires [Juliet and Jessie the Joja Clerks](https://www.nexusmods.com/stardewvalley/mods/6398). Jasper requires [Professor Jasper Thomas](https://www.nexusmods.com/stardewvalley/mods/5599).
+Requires [East Scarp](https://www.nexusmods.com/stardewvalley/mods/5787). Juliet requires [Juliet and Jessie the Joja Clerks](https://www.nexusmods.com/stardewvalley/mods/6398). Jasper requires [Professor Jasper Thomas](https://www.nexusmods.com/stardewvalley/mods/5599).
