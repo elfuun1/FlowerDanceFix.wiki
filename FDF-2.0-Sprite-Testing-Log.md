@@ -85,7 +85,7 @@ The following custom spritesheets for this mod have been tested for FDF compatib
 |[Ran's Harvest Goddess](https://www.nexusmods.com/stardewvalley/mods/2969)|?|?|?|?|?|?|?|
 |[Paul the Optometrist - a New NPC](https://www.nexusmods.com/stardewvalley/mods/3414)|?|?|?|?|?|?|?|
 |[Razolyn the Magnificent - Now Marriageable- Wizard Replacement](https://www.nexusmods.com/stardewvalley/mods/2898)|?|?|?|?|?|?|?|
-|[Custom NPC - Riley](https://www.nexusmods.com/stardewvalley/mods/5811))|?|?|?|?|?|?|?|
+|[Custom NPC - Riley](https://www.nexusmods.com/stardewvalley/mods/5811)|?|?|?|?|?|?|?|
 |[The Twlight Traveller-Custom NPC (API)](https://www.nexusmods.com/stardewvalley/mods/8158)|?|?|?|?|?|?|?|
 |[Isla - Custom NPC](https://www.nexusmods.com/stardewvalley/mods/6931)|?|?|?|?|?|?|?|
 |[Custom NPC Carnelian](https://www.nexusmods.com/stardewvalley/mods/7201)|?|?|?|?|?|?|?|
@@ -96,11 +96,11 @@ The following custom spritesheets for this mod have been tested for FDF compatib
 |[Clint Marriage Mod (Compatible with SVE)](https://www.nexusmods.com/stardewvalley/mods/4230)|?|?|?|?|?|?|?|
 |[Matthew - Custom NPC](https://www.nexusmods.com/stardewvalley/mods/9764)|?|?|?|?|?|?|?|
 |[Sable - New Custom NPC](https://www.nexusmods.com/stardewvalley/mods/12533)|?|?|?|?|?|?|?|
-|[Sable - New Custom NPC](https://www.nexusmods.com/stardewvalley/mods/12533)|?|?|?|?|?|?|?|
-|[Sable - New Custom NPC](https://www.nexusmods.com/stardewvalley/mods/12533)|?|?|?|?|?|?|?|
-|[Sable - New Custom NPC](https://www.nexusmods.com/stardewvalley/mods/12533)|?|?|?|?|?|?|?|
-|[Sable - New Custom NPC](https://www.nexusmods.com/stardewvalley/mods/12533)|?|?|?|?|?|?|?|
-|[Sable - New Custom NPC](https://www.nexusmods.com/stardewvalley/mods/12533)|?|?|?|?|?|?|?|
+|[Toshinori Yagi - All Might - NPC - Hero Academia](https://www.nexusmods.com/stardewvalley/mods/6617)|?|?|?|?|?|?|?|
+|[Custom npc John](https://www.nexusmods.com/stardewvalley/mods/4500)|?|?|?|?|?|?|?|
+|[Custom Npc Nikolai](https://www.nexusmods.com/stardewvalley/mods/4882)|?|?|?|?|?|?|?|
+|[sy_mokarin Dateable (and marry) Caroline](https://www.nexusmods.com/stardewvalley/mods/15532)|?|?|?|?|?|?|?|
+|[Custom NPC - Thurstan](https://www.nexusmods.com/stardewvalley/mods/12462)|?|?|?|?|?|?|?|
 
 # Custom Sprites
 
