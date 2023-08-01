@@ -87,6 +87,11 @@ The following custom spritesheets for this mod have been tested for FDF compatib
 |[Slightly Cuter Character Sprites](https://www.nexusmods.com/stardewvalley/mods/1437)|3.0.1|Poltergeister|Vanilla|Elliot|?|?|?|N/a|
 |[Slightly Cuter Character Sprites](https://www.nexusmods.com/stardewvalley/mods/1437)|3.0.1|Poltergeister|Vanilla|Shane|?|?|?|N/a|
 
+For more spritesheets in this style, see: 
+* [Seasonal Outfits - Slightly Cuter Aesthetic](https://www.nexusmods.com/stardewvalley/mods/5450) [(jump to FDF compat notes)](boop)
+* [Seasonal Outfits - Slightly Cuter Aesthetic for SVE](https://www.nexusmods.com/stardewvalley/mods/5969) [(jump to FDF compat notes)](https://github.com/elfuun1/FlowerDanceFix/wiki/FDF-2.0-Sprite-Testing-Log#seasonal-outfits---slightly-cuter-aesthetic-for-sve) 
+* [Seasonal Cute Characters for East Scarp](https://www.nexusmods.com/stardewvalley/mods/16045) [(jump to FDF compat notes)](boop)
+
 ## Seasonal Outfits - Slightly Cuter Aesthetic
 |Mod|Version|Author|Parent Mod|NPC|Working?|Fix|Date Tested|Notes|
 |---|---|---|---|---|---|---|---|---|
@@ -102,6 +107,11 @@ The following custom spritesheets for this mod have been tested for FDF compatib
 |[Seasonal Outfits - Slightly Cuter Aesthetic](https://www.nexusmods.com/stardewvalley/mods/5450)|4.0.4|Poltergeister|Vanilla|Sam|?|?|?|N/a|
 |[Seasonal Outfits - Slightly Cuter Aesthetic](https://www.nexusmods.com/stardewvalley/mods/5450)|4.0.4|Poltergeister|Vanilla|Elliot|?|?|?|N/a|
 |[Seasonal Outfits - Slightly Cuter Aesthetic](https://www.nexusmods.com/stardewvalley/mods/5450)|4.0.4|Poltergeister|Vanilla|Shane|?|?|?|N/a|
+
+For more spritesheets in this style, see: 
+* [Slightly Cuter Character Sprites](https://www.nexusmods.com/stardewvalley/mods/1437) (jump to FDF compat notes)](boop) 
+* [Seasonal Outfits - Slightly Cuter Aesthetic for SVE](https://www.nexusmods.com/stardewvalley/mods/5969) [(jump to FDF compat notes)](https://github.com/elfuun1/FlowerDanceFix/wiki/FDF-2.0-Sprite-Testing-Log#seasonal-outfits---slightly-cuter-aesthetic-for-sve) 
+* [Seasonal Cute Characters for East Scarp](https://www.nexusmods.com/stardewvalley/mods/16045) [(jump to FDF compat notes)](boop)
 
 ## Seasonal Outfits for SVE (Vanilla Style)
 |Mod|Version|Author|Parent Mod|NPC|Working?|Fix|Date Tested|Notes|
@@ -127,6 +137,11 @@ Requires [Stardew Valley Expanded](https://www.nexusmods.com/stardewvalley/mods/
 
 Requires [Stardew Valley Expanded](https://www.nexusmods.com/stardewvalley/mods/3753).
 
+For more spritesheets in this style, see: 
+* [Slightly Cuter Character Sprites](https://www.nexusmods.com/stardewvalley/mods/1437) (jump to FDF compat notes)](boop)
+* * [Seasonal Outfits - Slightly Cuter Aesthetic for SVE](https://www.nexusmods.com/stardewvalley/mods/5969) [(jump to FDF compat notes)](https://github.com/elfuun1/FlowerDanceFix/wiki/FDF-2.0-Sprite-Testing-Log#seasonal-outfits---slightly-cuter-aesthetic-for-sve) 
+* [Seasonal Outfits - Slightly Cuter Aesthetic for SVE](https://www.nexusmods.com/stardewvalley/mods/5969) [(jump to FDF compat notes)](https://github.com/elfuun1/FlowerDanceFix/wiki/FDF-2.0-Sprite-Testing-Log#seasonal-outfits---slightly-cuter-aesthetic-for-sve)  
+
 ## Seasonal Cute Characters for East Scarp
 |Mod|Version|Author|Parent Mod|NPC|Working?|Fix|Date Tested|Notes|
 |---|---|---|---|---|---|---|---|---|
@@ -136,6 +151,10 @@ Requires [Stardew Valley Expanded](https://www.nexusmods.com/stardewvalley/mods/
 |[Seasonal Cute Characters for East Scarp](https://www.nexusmods.com/stardewvalley/mods/16045)|1.0.0|Poltergeister|ES|Jasper|?|?|?|Optional file for download|
 
 Requires [East Scarp](https://www.nexusmods.com/stardewvalley/mods/5787). Juliet requires [Juliet and Jessie the Joja Clerks](https://www.nexusmods.com/stardewvalley/mods/6398). Jasper requires [Professor Jasper Thomas](https://www.nexusmods.com/stardewvalley/mods/5599).
+
+For more spritesheets in this style, see: 
+* [Slightly Cuter Character Sprites](https://www.nexusmods.com/stardewvalley/mods/1437) (jump to FDF compat notes)](boop)
+* [Seasonal Outfits - Slightly Cuter Aesthetic for SVE](https://www.nexusmods.com/stardewvalley/mods/5969) [(jump to FDF compat notes)](https://github.com/elfuun1/FlowerDanceFix/wiki/FDF-2.0-Sprite-Testing-Log#seasonal-outfits---slightly-cuter-aesthetic-for-sve) 
 
 ## Diverse Stardew Valley
 |Mod|Version|Author|Parent Mod|NPC|Variant|Working?|Fix|Date Tested|Notes|
