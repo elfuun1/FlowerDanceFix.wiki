@@ -109,7 +109,7 @@ For more spritesheets in this style, see:
 |[Seasonal Outfits - Slightly Cuter Aesthetic](https://www.nexusmods.com/stardewvalley/mods/5450)|4.0.4|Poltergeister|Vanilla|Shane|?|?|?|N/a|
 
 For more spritesheets in this style, see: 
-* [Slightly Cuter Character Sprites](https://www.nexusmods.com/stardewvalley/mods/1437) (jump to FDF compat notes)](boop) 
+* [Slightly Cuter Character Sprites](https://www.nexusmods.com/stardewvalley/mods/1437) [(jump to FDF compat notes)](boop) 
 * [Seasonal Outfits - Slightly Cuter Aesthetic for SVE](https://www.nexusmods.com/stardewvalley/mods/5969) [(jump to FDF compat notes)](https://github.com/elfuun1/FlowerDanceFix/wiki/FDF-2.0-Sprite-Testing-Log#seasonal-outfits---slightly-cuter-aesthetic-for-sve) 
 * [Seasonal Cute Characters for East Scarp](https://www.nexusmods.com/stardewvalley/mods/16045) [(jump to FDF compat notes)](boop)
 
