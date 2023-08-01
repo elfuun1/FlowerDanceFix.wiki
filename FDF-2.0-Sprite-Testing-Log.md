@@ -139,7 +139,7 @@ Requires [East Scarp](https://www.nexusmods.com/stardewvalley/mods/5787). Juliet
 
 ## Diverse Stardew Valley
 |Mod|Version|Author|Parent Mod|NPC|Variant|Working?|Fix|Date Tested|Notes|
-|---|---|---|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|---|---|---|
 |[Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)|3.0.1|Airyn + DSV Team|Vanilla|Abigail|Modded Plus-Size|?|?|?|N/a|
 |[Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)|3.0.1|Airyn + DSV Team|Vanilla|Abigail|Modded Straight-Size|?|?|?|N/a|
 |[Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)|3.0.1|Airyn + DSV Team|Vanilla|Abigail|Modded Plus-Size|?|?|?|N/a|
