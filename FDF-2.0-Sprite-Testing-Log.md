@@ -11,6 +11,8 @@ A testing log of custom NPCs and custom spritesheets for compatibility with FDF 
 |[Stardew Valley Expanded](https://www.nexusmods.com/stardewvalley/mods/3753)|1.14.24|FlashShifter + SVE Team|Magnus Rasmodius|?|?|?|?|
 |[Stardew Valley Expanded](https://www.nexusmods.com/stardewvalley/mods/3753)|1.14.24|FlashShifter + SVE Team|Lance|?|?|?|Locked datable behind storyline|
 
+See the [Stardew Valley Expanded Wiki](https://stardew-valley-expanded.fandom.com/wiki/Stardew_Valley_Expanded_Wiki) for more details on these datable NPCs.
+
 ## Ridgeside Village
 |Mod|Version|Author|NPC|Working?|Fix|Date Tested|Notes|
 |---|---|---|---|---|---|---|---|
@@ -35,6 +37,8 @@ A testing log of custom NPCs and custom spritesheets for compatibility with FDF 
 |[Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/7286)|2.4.1|Rafseazz + RSV Team|Paula|True|N/a|31/07/2023|Locked datable behind storyline|
 |[Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/7286)|2.4.1|Rafseazz + RSV Team|Zayne|True|N/a|31/07/2023|Locked datable behind storyline|
 
+See the [Ridgeside Village Wiki](https://ridgeside.fandom.com/wiki/Ridgeside_Village_Wiki) for more details on these datable NPCs.
+
 ## East Scarp
 |Mod|Version|Author|NPC|Working?|Fix|Date Tested|Notes|
 |---|---|---|---|---|---|---|---|
@@ -46,6 +50,7 @@ A testing log of custom NPCs and custom spritesheets for compatibility with FDF 
 |[Tristan](https://www.nexusmods.com/stardewvalley/mods/6675)|1.3.4|Lemurkat|Tristan|?|?|?|?|
 |[Professor Jasper Thomas](https://www.nexusmods.com/stardewvalley/mods/5599)|1.7.6|Lemurkat|Jasper|?|?|?|?|
 
+See the [East Scarp Wiki](https://eastscarp.fandom.com/wiki/East_Scarp_Wiki) for more details on these datable NPCs.
 
 # Single Custom NPCs
 |Mod|Version|Author|NPC|Working?|Fix|Date Tested|Notes|
