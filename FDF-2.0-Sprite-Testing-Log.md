@@ -81,7 +81,26 @@ The following custom spritesheets for this mod have been tested for FDF compatib
 |[Looking For Love](https://www.nexusmods.com/stardewvalley/mods/10206)|?|?|?|?|?|?|?|
 |[The Robin Romance Mod](https://www.nexusmods.com/stardewvalley/mods/3239)|?|?|?|?|?|?|?|
 |[Lucikiel - New Custom NPC (King's Raid)](https://www.nexusmods.com/stardewvalley/mods/6307)|?|?|?|?|?|?|?|
+|[Sorren - Original NPC](https://www.nexusmods.com/stardewvalley/mods/4040)|?|?|?|?|?|?|?|
 |[Ran's Harvest Goddess](https://www.nexusmods.com/stardewvalley/mods/2969)|?|?|?|?|?|?|?|
+|[Paul the Optometrist - a New NPC](https://www.nexusmods.com/stardewvalley/mods/3414)|?|?|?|?|?|?|?|
+|[Razolyn the Magnificent - Now Marriageable- Wizard Replacement](https://www.nexusmods.com/stardewvalley/mods/2898)|?|?|?|?|?|?|?|
+|[Custom NPC - Riley][(https://www.nexusmods.com/stardewvalley/mods/2969](https://www.nexusmods.com/stardewvalley/mods/5811))|?|?|?|?|?|?|?|
+|[The Twlight Traveller-Custom NPC (API)](https://www.nexusmods.com/stardewvalley/mods/8158)|?|?|?|?|?|?|?|
+|[Isla - Custom NPC](https://www.nexusmods.com/stardewvalley/mods/6931)|?|?|?|?|?|?|?|
+|[Custom NPC Carnelian](https://www.nexusmods.com/stardewvalley/mods/7201)|?|?|?|?|?|?|?|
+|[The Stray Catfe - BETA](https://www.nexusmods.com/stardewvalley/mods/5533)|?|?|?|?|?|?|?|
+|[New NPC Mona](https://www.nexusmods.com/stardewvalley/mods/3244)|?|?|?|?|?|?|?|
+|[NPC Figg](https://www.nexusmods.com/stardewvalley/mods/6819)|?|?|?|?|?|?|?|
+|[New NPC Rydell](https://www.nexusmods.com/stardewvalley/mods/7234)|?|?|?|?|?|?|?|
+|[Clint Marriage Mod (Compatible with SVE)](https://www.nexusmods.com/stardewvalley/mods/4230)|?|?|?|?|?|?|?|
+|[Matthew - Custom NPC](https://www.nexusmods.com/stardewvalley/mods/9764)|?|?|?|?|?|?|?|
+|[Sable - New Custom NPC](https://www.nexusmods.com/stardewvalley/mods/12533)|?|?|?|?|?|?|?|
+|[Sable - New Custom NPC](https://www.nexusmods.com/stardewvalley/mods/12533)|?|?|?|?|?|?|?|
+|[Sable - New Custom NPC](https://www.nexusmods.com/stardewvalley/mods/12533)|?|?|?|?|?|?|?|
+|[Sable - New Custom NPC](https://www.nexusmods.com/stardewvalley/mods/12533)|?|?|?|?|?|?|?|
+|[Sable - New Custom NPC](https://www.nexusmods.com/stardewvalley/mods/12533)|?|?|?|?|?|?|?|
+|[Sable - New Custom NPC](https://www.nexusmods.com/stardewvalley/mods/12533)|?|?|?|?|?|?|?|
 
 # Custom Sprites
 
