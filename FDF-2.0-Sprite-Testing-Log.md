@@ -67,7 +67,21 @@ The following custom spritesheets for this mod have been tested for FDF compatib
 |[Lunna - Astray in Stardew Valley](https://www.nexusmods.com/stardewvalley/mods/6626)|3.4.10|Rafseazz|Lunna|?|?|?|N/a|
 |[Lunna - Astray in Stardew Valley](https://www.nexusmods.com/stardewvalley/mods/6626)|3.4.10|Rafseazz|Bianka|?|?|?|N/a|
 |[Lunna - Astray in Stardew Valley](https://www.nexusmods.com/stardewvalley/mods/6626)|3.4.10|Rafseazz|Raphael|?|?|?|N/a|
-
+|[Ancient History - A Museum Expansion mod](https://www.nexusmods.com/stardewvalley/mods/6027)|?|?|?|?|?|?|?|
+|[Boarding House and Bus Stop Extension](https://www.nexusmods.com/stardewvalley/mods/4120/)|?|?|?|?|?|?|?|
+|[Jade NPC](https://www.nexusmods.com/stardewvalley/mods/5559)|?|?|?|?|?|?|?|
+|[Datable Jodi](https://www.nexusmods.com/stardewvalley/mods/7721)|?|?|?|?|?|?|?|
+|[Custom NPC - Belos](https://www.nexusmods.com/stardewvalley/mods/6679)|?|?|?|?|?|?|?|
+|[Wilford - New Custom NPC](https://www.nexusmods.com/stardewvalley/mods/7313)|?|?|?|?|?|?|?|
+|[Custom NPC - OpenFire](https://www.nexusmods.com/stardewvalley/mods/7078)|?|?|?|?|?|?|?|
+|[College Boy Mike - Custom NPC](https://www.nexusmods.com/stardewvalley/mods/6288)|?|?|?|?|?|?|?|
+|[Delores - Custom NPC](https://www.nexusmods.com/stardewvalley/mods/5510)|?|?|?|?|?|?|?|
+|[Adventurer's Guild Expanded](https://www.nexusmods.com/stardewvalley/mods/12102)|?|?|?|?|?|?|?|
+|[Shiko - New Custom NPC](https://www.nexusmods.com/stardewvalley/mods/3732)|?|?|?|?|?|?|?|
+|[Looking For Love](https://www.nexusmods.com/stardewvalley/mods/10206)|?|?|?|?|?|?|?|
+|[The Robin Romance Mod](https://www.nexusmods.com/stardewvalley/mods/3239)|?|?|?|?|?|?|?|
+|[Lucikiel - New Custom NPC (King's Raid)](https://www.nexusmods.com/stardewvalley/mods/6307)|?|?|?|?|?|?|?|
+|[Ran's Harvest Goddess](https://www.nexusmods.com/stardewvalley/mods/2969)|?|?|?|?|?|?|?|
 
 # Custom Sprites
 
