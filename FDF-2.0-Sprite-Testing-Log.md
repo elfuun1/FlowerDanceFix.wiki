@@ -47,6 +47,7 @@ See the [Ridgeside Village Wiki](https://ridgeside.fandom.com/wiki/Ridgeside_Vil
 |Mod|Version|Author|NPC|Working?|Fix|Date Tested|Notes|
 |---|---|---|---|---|---|---|---|
 |[East Scarp](https://www.nexusmods.com/stardewvalley/mods/5787)|2.3.6|Lemurkat & Kdau|Aideen|?|?|?|?|
+|[East Scarp](https://www.nexusmods.com/stardewvalley/mods/5787)|2.3.6|Lemurkat & Kdau|Kataryna|?|?|?|?|
 |[Never Ending Adventure - NPC Mateo](https://www.nexusmods.com/stardewvalley/mods/12369)|1.7.0|FellowClown|Barron|?|?|?|?|
 |[Travelling Dreamer](https://www.nexusmods.com/stardewvalley/mods/15881)|1.9.4|DestyNova|Mateo|?|?|?|?|
 |[Always Raining in the Valley - Custom NPCs for East Scarp](https://www.nexusmods.com/stardewvalley/mods/9999)|1.0.3|Himetarts|Sterling|?|?|?|?|
@@ -55,6 +56,9 @@ See the [Ridgeside Village Wiki](https://ridgeside.fandom.com/wiki/Ridgeside_Vil
 |[Professor Jasper Thomas](https://www.nexusmods.com/stardewvalley/mods/5599)|1.7.6|Lemurkat|Jasper|?|?|?|?|
 
 See the [East Scarp Wiki](https://eastscarp.fandom.com/wiki/East_Scarp_Wiki) for more details on these datable NPCs.
+
+The following custom spritesheets for this mod have been tested for FDF compatibility:
+* [Seasonal Outfits for SVE (Vanilla Style)](https://www.nexusmods.com/stardewvalley/mods/5975) [(jump to FDF compat notes)](blep)
 
 # Custom NPCs
 |Mod|Version|Author|NPC|Working?|Fix|Date Tested|Notes|
@@ -120,3 +124,13 @@ Requires [Stardew Valley Expanded](https://www.nexusmods.com/stardewvalley/mods/
 |[Seasonal Outfits - Slightly Cuter Aesthetic for SVE](https://www.nexusmods.com/stardewvalley/mods/5969)|2.3.4|Poltergeister|SVE|Lance|?|?|?|N/a|
 
 Requires [Stardew Valley Expanded](https://www.nexusmods.com/stardewvalley/mods/3753).
+
+## Seasonal Cute Characters for East Scarp
+|Mod|Version|Author|Parent Mod|NPC|Working?|Fix|Date Tested|Notes|
+|---|---|---|---|---|---|---|---|---|
+|[Seasonal Cute Characters for East Scarp](https://www.nexusmods.com/stardewvalley/mods/16045)|1.0.1|Poltergeister|ES|Aideen|?|?|?|N/a|
+|[Seasonal Cute Characters for East Scarp](https://www.nexusmods.com/stardewvalley/mods/16045)|1.0.1|Poltergeister|ES|Kataryna|?|?|?|N/a|
+|[Seasonal Cute Characters for East Scarp](https://www.nexusmods.com/stardewvalley/mods/16045)|1.0.1|Poltergeister|ES|Juliet|?|?|?|Optional file for download|
+|[Seasonal Cute Characters for East Scarp](https://www.nexusmods.com/stardewvalley/mods/16045)|1.0.0|Poltergeister|ES|Jasper|?|?|?|Optional file for download|
+
+Requires [East Scarp](https://www.nexusmods.com/stardewvalley/mods/5787. Juliet requires [Juliet and Jessie the Joja Clerks](https://www.nexusmods.com/stardewvalley/mods/6398). Jasper requires [Professor Jasper Thomas](https://www.nexusmods.com/stardewvalley/mods/5599).
