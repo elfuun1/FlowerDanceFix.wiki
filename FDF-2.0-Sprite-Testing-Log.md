@@ -1,6 +1,6 @@
 A testing log of custom NPCs and custom spritesheets for compatibility with FDF 2.0. May contain spoilers for mods.
 
-# Expansions and Expansion Add-Ons
+# Large Expansions and Expansion Add-Ons
 ## Stardew Valley Expanded
 |Mod|Version|Author|NPC|Working?|Fix|Date Tested|Notes|
 |---|---|---|---|---|---|---|---|
@@ -52,12 +52,54 @@ See the [Ridgeside Village Wiki](https://ridgeside.fandom.com/wiki/Ridgeside_Vil
 
 See the [East Scarp Wiki](https://eastscarp.fandom.com/wiki/East_Scarp_Wiki) for more details on these datable NPCs.
 
-# Single Custom NPCs
+# Custom NPCs
 |Mod|Version|Author|NPC|Working?|Fix|Date Tested|Notes|
 |---|---|---|---|---|---|---|---|
 |[Aspen - New Custom Dateable NPC](https://www.nexusmods.com/stardewvalley/mods/6754)|0.0.52|Invatorzen|Aspen|True|N/a|31/07/2023|N/a|
+|[Lunna - Astray in Stardew Valley](https://www.nexusmods.com/stardewvalley/mods/6626)|3.4.10|Rafseazz|Lunna|?|?|?|N/a|
+|[Lunna - Astray in Stardew Valley](https://www.nexusmods.com/stardewvalley/mods/6626)|3.4.10|Rafseazz|Bianka|?|?|?|N/a|
+|[Lunna - Astray in Stardew Valley](https://www.nexusmods.com/stardewvalley/mods/6626)|3.4.10|Rafseazz|Raphael|?|?|?|N/a|
+
 
 # Custom Sprites
+
+## Slightly Cuter Character Sprites
 |Mod|Version|Author|Parent Mod|NPC|Working?|Fix|Date Tested|Notes|
 |---|---|---|---|---|---|---|---|---|
-|[sample](https://www.nexusmods.com/stardewvalley/mods/)|0.0.0|Author|Parent Mod|NPC|True|N/a|Date|N/a|
+|[Slightly Cuter Character Sprites](https://www.nexusmods.com/stardewvalley/mods/1437)|3.0.1|Poltergeister|Vanilla|Abigail|?|?|?|N/a|
+|[Slightly Cuter Character Sprites](https://www.nexusmods.com/stardewvalley/mods/1437)|3.0.1|Poltergeister|Vanilla|Haley|?|?|?|N/a|
+|[Slightly Cuter Character Sprites](https://www.nexusmods.com/stardewvalley/mods/1437)|3.0.1|Poltergeister|Vanilla|Maru|?|?|?|N/a|
+|[Slightly Cuter Character Sprites](https://www.nexusmods.com/stardewvalley/mods/1437)|3.0.1|Poltergeister|Vanilla|Penny|?|?|?|N/a|
+|[Slightly Cuter Character Sprites](https://www.nexusmods.com/stardewvalley/mods/1437)|3.0.1|Poltergeister|Vanilla|Leah|?|?|?|N/a|
+|[Slightly Cuter Character Sprites](https://www.nexusmods.com/stardewvalley/mods/1437)|3.0.1|Poltergeister|Vanilla|Emily|?|?|?|N/a|
+|[Slightly Cuter Character Sprites](https://www.nexusmods.com/stardewvalley/mods/1437)|3.0.1|Poltergeister|Vanilla|Sebastian|?|?|?|N/a|
+|[Slightly Cuter Character Sprites](https://www.nexusmods.com/stardewvalley/mods/1437)|3.0.1|Poltergeister|Vanilla|Alex|?|?|?|N/a|
+|[Slightly Cuter Character Sprites](https://www.nexusmods.com/stardewvalley/mods/1437)|3.0.1|Poltergeister|Vanilla|Harvey|?|?|?|N/a|
+|[Slightly Cuter Character Sprites](https://www.nexusmods.com/stardewvalley/mods/1437)|3.0.1|Poltergeister|Vanilla|Elliot|?|?|?|N/a|
+|[Slightly Cuter Character Sprites](https://www.nexusmods.com/stardewvalley/mods/1437)|3.0.1|Poltergeister|Vanilla|Shane|?|?|?|N/a|
+
+## Seasonal Outfits - Slightly Cuter Aesthetic
+|Mod|Version|Author|Parent Mod|NPC|Working?|Fix|Date Tested|Notes|
+|---|---|---|---|---|---|---|---|---|
+|[Seasonal Outfits - Slightly Cuter Aesthetic](https://www.nexusmods.com/stardewvalley/mods/5450)|4.0.4|Poltergeister|Vanilla|Abigail|?|?|?|N/a|
+|[Seasonal Outfits - Slightly Cuter Aesthetic](https://www.nexusmods.com/stardewvalley/mods/5450)|4.0.4|Poltergeister|Vanilla|Haley|?|?|?|N/a|
+|[Seasonal Outfits - Slightly Cuter Aesthetic](https://www.nexusmods.com/stardewvalley/mods/5450)|4.0.4|Poltergeister|Vanilla|Maru|?|?|?|N/a|
+|[Seasonal Outfits - Slightly Cuter Aesthetic](https://www.nexusmods.com/stardewvalley/mods/5450)|4.0.4|Poltergeister|Vanilla|Penny|?|?|?|N/a|
+|[Seasonal Outfits - Slightly Cuter Aesthetic](https://www.nexusmods.com/stardewvalley/mods/5450)|4.0.4|Poltergeister|Vanilla|Leah|?|?|?|N/a|
+|[Seasonal Outfits - Slightly Cuter Aesthetic](https://www.nexusmods.com/stardewvalley/mods/5450)|4.0.4|Poltergeister|Vanilla|Emily|?|?|?|N/a|
+|[Seasonal Outfits - Slightly Cuter Aesthetic](https://www.nexusmods.com/stardewvalley/mods/5450)|4.0.4|Poltergeister|Vanilla|Sebastian|?|?|?|N/a|
+|[Seasonal Outfits - Slightly Cuter Aesthetic](https://www.nexusmods.com/stardewvalley/mods/5450)|4.0.4|Poltergeister|Vanilla|Alex|?|?|?|N/a|
+|[Seasonal Outfits - Slightly Cuter Aesthetic](https://www.nexusmods.com/stardewvalley/mods/5450)|4.0.4|Poltergeister|Vanilla|Harvey|?|?|?|N/a|
+|[Seasonal Outfits - Slightly Cuter Aesthetic](https://www.nexusmods.com/stardewvalley/mods/5450)|4.0.4|Poltergeister|Vanilla|Elliot|?|?|?|N/a|
+|[Seasonal Outfits - Slightly Cuter Aesthetic](https://www.nexusmods.com/stardewvalley/mods/5450)|4.0.4|Poltergeister|Vanilla|Shane|?|?|?|N/a|
+
+## Seasonal Outfits for SVE (Vanilla Style)
+|Mod|Version|Author|Parent Mod|NPC|Working?|Fix|Date Tested|Notes|
+|---|---|---|---|---|---|---|---|---|
+|[Seasonal Outfits for SVE (Vanilla Style)](https://www.nexusmods.com/stardewvalley/mods/5975)|1.7.2|Poltergeister & Tanpoponoko|Vanilla|Sophia|?|?|?|N/a|
+|[Seasonal Outfits for SVE (Vanilla Style)](https://www.nexusmods.com/stardewvalley/mods/5975)|1.7.2|Poltergeister & Tanpoponoko|Vanilla|Olivia|?|?|?|N/a|
+|[Seasonal Outfits for SVE (Vanilla Style)](https://www.nexusmods.com/stardewvalley/mods/5975)|1.7.2|Poltergeister & Tanpoponoko|Vanilla|Victor|?|?|?|N/a|
+|[Seasonal Outfits for SVE (Vanilla Style)](https://www.nexusmods.com/stardewvalley/mods/5975)|1.7.2|Poltergeister & Tanpoponoko|Vanilla|Claire|?|?|?|Locked datable behind storyline|
+|[Seasonal Outfits for SVE (Vanilla Style)](https://www.nexusmods.com/stardewvalley/mods/5975)|1.7.2|Poltergeister & Tanpoponoko|Vanilla|Magnus Rasmodius|?|?|?|N/a|
+|[Seasonal Outfits for SVE (Vanilla Style)](https://www.nexusmods.com/stardewvalley/mods/5975)|1.7.2|Poltergeister & Tanpoponoko|Vanilla|Lance|?|?|?|N/a|
+
