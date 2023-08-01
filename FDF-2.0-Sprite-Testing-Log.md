@@ -7,7 +7,7 @@
 |[Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/7286)|2.4.1|Ian|True|N/a|31/07/2023|
 |[Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/7286)|2.4.1|Jeric|True|N/a|31/07/2023|
 |[Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/7286)|2.4.1|Kenneth|True|N/a|31/07/2023|
-|[Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/7286)|2.4.1||Phillip|True|N/a|31/07/2023|
+|[Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/7286)|2.4.1|Phillip|True|N/a|31/07/2023|
 |[Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/7286)|2.4.1|Sean|True|N/a|31/07/2023|
 |[Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/7286)|2.4.1|Alissa|True|N/a|31/07/2023|
 |[Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/7286)|2.4.1|Blair|True|N/a|31/07/2023|
