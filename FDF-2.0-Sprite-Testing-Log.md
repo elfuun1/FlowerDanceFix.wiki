@@ -83,6 +83,7 @@ The following custom spritesheets for this mod have been tested for FDF compatib
 |[Slightly Cuter Character Sprites](https://www.nexusmods.com/stardewvalley/mods/1437)|3.0.1|Poltergeister|Vanilla|Sebastian|?|?|?|N/a|
 |[Slightly Cuter Character Sprites](https://www.nexusmods.com/stardewvalley/mods/1437)|3.0.1|Poltergeister|Vanilla|Alex|?|?|?|N/a|
 |[Slightly Cuter Character Sprites](https://www.nexusmods.com/stardewvalley/mods/1437)|3.0.1|Poltergeister|Vanilla|Harvey|?|?|?|N/a|
+|[Slightly Cuter Character Sprites](https://www.nexusmods.com/stardewvalley/mods/1437)|3.0.1|Poltergeister|Vanilla|Sam|?|?|?|N/a|
 |[Slightly Cuter Character Sprites](https://www.nexusmods.com/stardewvalley/mods/1437)|3.0.1|Poltergeister|Vanilla|Elliot|?|?|?|N/a|
 |[Slightly Cuter Character Sprites](https://www.nexusmods.com/stardewvalley/mods/1437)|3.0.1|Poltergeister|Vanilla|Shane|?|?|?|N/a|
 
@@ -98,6 +99,7 @@ The following custom spritesheets for this mod have been tested for FDF compatib
 |[Seasonal Outfits - Slightly Cuter Aesthetic](https://www.nexusmods.com/stardewvalley/mods/5450)|4.0.4|Poltergeister|Vanilla|Sebastian|?|?|?|N/a|
 |[Seasonal Outfits - Slightly Cuter Aesthetic](https://www.nexusmods.com/stardewvalley/mods/5450)|4.0.4|Poltergeister|Vanilla|Alex|?|?|?|N/a|
 |[Seasonal Outfits - Slightly Cuter Aesthetic](https://www.nexusmods.com/stardewvalley/mods/5450)|4.0.4|Poltergeister|Vanilla|Harvey|?|?|?|N/a|
+|[Seasonal Outfits - Slightly Cuter Aesthetic](https://www.nexusmods.com/stardewvalley/mods/5450)|4.0.4|Poltergeister|Vanilla|Sam|?|?|?|N/a|
 |[Seasonal Outfits - Slightly Cuter Aesthetic](https://www.nexusmods.com/stardewvalley/mods/5450)|4.0.4|Poltergeister|Vanilla|Elliot|?|?|?|N/a|
 |[Seasonal Outfits - Slightly Cuter Aesthetic](https://www.nexusmods.com/stardewvalley/mods/5450)|4.0.4|Poltergeister|Vanilla|Shane|?|?|?|N/a|
 
@@ -134,3 +136,43 @@ Requires [Stardew Valley Expanded](https://www.nexusmods.com/stardewvalley/mods/
 |[Seasonal Cute Characters for East Scarp](https://www.nexusmods.com/stardewvalley/mods/16045)|1.0.0|Poltergeister|ES|Jasper|?|?|?|Optional file for download|
 
 Requires [East Scarp](https://www.nexusmods.com/stardewvalley/mods/5787). Juliet requires [Juliet and Jessie the Joja Clerks](https://www.nexusmods.com/stardewvalley/mods/6398). Jasper requires [Professor Jasper Thomas](https://www.nexusmods.com/stardewvalley/mods/5599).
+
+## Diverse Stardew Valley
+|Mod|Version|Author|Parent Mod|NPC|Variant|Working?|Fix|Date Tested|Notes|
+|---|---|---|---|---|---|---|---|---|
+|[Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)|3.0.1|Airyn + DSV Team|Vanilla|Abigail|Modded Plus-Size|?|?|?|N/a|
+|[Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)|3.0.1|Airyn + DSV Team|Vanilla|Abigail|Modded Straight-Size|?|?|?|N/a|
+|[Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)|3.0.1|Airyn + DSV Team|Vanilla|Abigail|Modded Plus-Size|?|?|?|N/a|
+|[Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)|3.0.1|Airyn + DSV Team|Vanilla|Abigail|Modded Straight-Size|?|?|?|N/a|
+|[Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)|3.0.1|Airyn + DSV Team|Vanilla|Haley|Black|?|?|?|N/a|
+|[Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)|3.0.1|Airyn + DSV Team|Vanilla|Haley|Romani|?|?|?|N/a|
+|[Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)|3.0.1|Airyn + DSV Team|Vanilla|Haley|Vanilla|?|?|?|N/a|
+|[Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)|3.0.1|Airyn + DSV Team|Vanilla|Maru|Modded Notsnuffie|?|?|?|N/a|
+|[Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)|3.0.1|Airyn + DSV Team|Vanilla|Maru|Modded Lavender|?|?|?|N/a|
+|[Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)|3.0.1|Airyn + DSV Team|Vanilla|Maru|Vanilla|?|?|?|N/a|
+|[Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)|3.0.1|Airyn + DSV Team|Vanilla|Penny|Mixed|?|?|?|N/a|
+|[Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)|3.0.1|Airyn + DSV Team|Vanilla|Penny|Modded Airyn/Notsnuffie Large|?|?|?|N/a|
+|[Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)|3.0.1|Airyn + DSV Team|Vanilla|Penny|Modded Airyn/Notsnuffie Small|?|?|?|N/a|
+|[Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)|3.0.1|Airyn + DSV Team|Vanilla|Penny|Vanilla|?|?|?|N/a|
+|[Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)|3.0.1|Airyn + DSV Team|Vanilla|Leah|Native|?|?|?|N/a|
+|[Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)|3.0.1|Airyn + DSV Team|Vanilla|Leah|Butch|?|?|?|N/a|
+|[Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)|3.0.1|Airyn + DSV Team|Vanilla|Leah|Vanilla|?|?|?|N/a|
+|[Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)|3.0.1|Airyn + DSV Team|Vanilla|Emily|Black|?|?|?|N/a|
+|[Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)|3.0.1|Airyn + DSV Team|Vanilla|Emily|Romani|?|?|?|N/a|
+|[Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)|3.0.1|Airyn + DSV Team|Vanilla|Emily|Vanilla|?|?|?|N/a|
+|[Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)|3.0.1|Airyn + DSV Team|Vanilla|Sebastian|Modded Purple|?|?|?|N/a|
+|[Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)|3.0.1|Airyn + DSV Team|Vanilla|Sebastian|Modded Black|?|?|?|N/a|
+|[Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)|3.0.1|Airyn + DSV Team|Vanilla|Sebastian|Vanilla|?|?|?|N/a|
+|[Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)|3.0.1|Airyn + DSV Team|Vanilla|Alex|Mexican|?|?|?|N/a|
+|[Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)|3.0.1|Airyn + DSV Team|Vanilla|Alex|Samoan|?|?|?|N/a|
+|[Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)|3.0.1|Airyn + DSV Team|Vanilla|Alex|Vanilla|?|?|?|N/a|
+|[Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)|3.0.1|Airyn + DSV Team|Vanilla|Harvey|Modded Sikh|?|?|?|N/a|
+|[Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)|3.0.1|Airyn + DSV Team|Vanilla|Harvey|Modded Non-Sikh|?|?|?|N/a|
+|[Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)|3.0.1|Airyn + DSV Team|Vanilla|Harvey|Vanilla|?|?|?|N/a|
+|[Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)|3.0.1|Airyn + DSV Team|Vanilla|Sam|Modded Darker|?|?|?|N/a|
+|[Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)|3.0.1|Airyn + DSV Team|Vanilla|Sam|Modded Lighter|?|?|?|N/a|
+|[Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)|3.0.1|Airyn + DSV Team|Vanilla|Sam|Vanilla|?|?|?|N/a|
+|[Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)|3.0.1|Airyn + DSV Team|Vanilla|Elliot|Modded|?|?|?|N/a|
+|[Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)|3.0.1|Airyn + DSV Team|Vanilla|Elliot|Vanilla|?|?|?|N/a|
+|[Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)|3.0.1|Airyn + DSV Team|Vanilla|Shane|Modded|?|?|?|N/a|
+|[Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)|3.0.1|Airyn + DSV Team|Vanilla|Shane|Vanilla|?|?|?|N/a|
