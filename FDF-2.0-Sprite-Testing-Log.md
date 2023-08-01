@@ -96,10 +96,19 @@ See the [East Scarp Wiki](https://eastscarp.fandom.com/wiki/East_Scarp_Wiki) for
 ## Seasonal Outfits for SVE (Vanilla Style)
 |Mod|Version|Author|Parent Mod|NPC|Working?|Fix|Date Tested|Notes|
 |---|---|---|---|---|---|---|---|---|
-|[Seasonal Outfits for SVE (Vanilla Style)](https://www.nexusmods.com/stardewvalley/mods/5975)|1.7.2|Poltergeister & Tanpoponoko|Vanilla|Sophia|?|?|?|N/a|
-|[Seasonal Outfits for SVE (Vanilla Style)](https://www.nexusmods.com/stardewvalley/mods/5975)|1.7.2|Poltergeister & Tanpoponoko|Vanilla|Olivia|?|?|?|N/a|
-|[Seasonal Outfits for SVE (Vanilla Style)](https://www.nexusmods.com/stardewvalley/mods/5975)|1.7.2|Poltergeister & Tanpoponoko|Vanilla|Victor|?|?|?|N/a|
-|[Seasonal Outfits for SVE (Vanilla Style)](https://www.nexusmods.com/stardewvalley/mods/5975)|1.7.2|Poltergeister & Tanpoponoko|Vanilla|Claire|?|?|?|Locked datable behind storyline|
-|[Seasonal Outfits for SVE (Vanilla Style)](https://www.nexusmods.com/stardewvalley/mods/5975)|1.7.2|Poltergeister & Tanpoponoko|Vanilla|Magnus Rasmodius|?|?|?|N/a|
-|[Seasonal Outfits for SVE (Vanilla Style)](https://www.nexusmods.com/stardewvalley/mods/5975)|1.7.2|Poltergeister & Tanpoponoko|Vanilla|Lance|?|?|?|N/a|
+|[Seasonal Outfits for SVE (Vanilla Style)](https://www.nexusmods.com/stardewvalley/mods/5975)|1.7.2|Poltergeister & Tanpoponoko|SVE|Sophia|?|?|?|N/a|
+|[Seasonal Outfits for SVE (Vanilla Style)](https://www.nexusmods.com/stardewvalley/mods/5975)|1.7.2|Poltergeister & Tanpoponoko|SVE|Olivia|?|?|?|N/a|
+|[Seasonal Outfits for SVE (Vanilla Style)](https://www.nexusmods.com/stardewvalley/mods/5975)|1.7.2|Poltergeister & Tanpoponoko|SVE|Victor|?|?|?|N/a|
+|[Seasonal Outfits for SVE (Vanilla Style)](https://www.nexusmods.com/stardewvalley/mods/5975)|1.7.2|Poltergeister & Tanpoponoko|SVE|Claire|?|?|?|Locked datable behind storyline|
+|[Seasonal Outfits for SVE (Vanilla Style)](https://www.nexusmods.com/stardewvalley/mods/5975)|1.7.2|Poltergeister & Tanpoponoko|SVE|Magnus Rasmodius|?|?|?|N/a|
+|[Seasonal Outfits for SVE (Vanilla Style)](https://www.nexusmods.com/stardewvalley/mods/5975)|1.7.2|Poltergeister & Tanpoponoko|SVE|Lance|?|?|?|N/a|
 
+## Seasonal Outfits - Slightly Cuter Aesthetic for SVE
+|Mod|Version|Author|Parent Mod|NPC|Working?|Fix|Date Tested|Notes|
+|---|---|---|---|---|---|---|---|---|
+|[Seasonal Outfits - Slightly Cuter Aesthetic for SVE](https://www.nexusmods.com/stardewvalley/mods/5969)|1.7.2|Poltergeister|SVE|Sophia|?|?|?|N/a|
+|[Seasonal Outfits - Slightly Cuter Aesthetic for SVE](https://www.nexusmods.com/stardewvalley/mods/5969)|1.7.2|Poltergeister|SVE|Olivia|?|?|?|N/a|
+|[Seasonal Outfits - Slightly Cuter Aesthetic for SVE](https://www.nexusmods.com/stardewvalley/mods/5969)|1.7.2|Poltergeister|SVE|Victor|?|?|?|N/a|
+|[Seasonal Outfits - Slightly Cuter Aesthetic for SVE](https://www.nexusmods.com/stardewvalley/mods/5969)|1.7.2|Poltergeister|SVE|Claire|?|?|?|Locked datable behind storyline|
+|[Seasonal Outfits - Slightly Cuter Aesthetic for SVE](https://www.nexusmods.com/stardewvalley/mods/5969)|1.7.2|Poltergeister|SVE|Magnus Rasmodius|?|?|?|N/a|
+|[Seasonal Outfits - Slightly Cuter Aesthetic for SVE](https://www.nexusmods.com/stardewvalley/mods/5969)|1.7.2|Poltergeister|SVE|Lance|?|?|?|N/a|
