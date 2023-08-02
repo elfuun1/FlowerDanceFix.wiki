@@ -123,17 +123,8 @@ See the [Lizzie's Mods for Stardew Valley Wiki](https://www.stoffton.com/index.p
 |Mod|Version|Author|Parent Mod|NPC|Variant|Working?|Fix|Date Tested|Notes|
 |---|---|---|---|---|---|---|---|---|---|
 |[mod](link)|version|author|parent|npc|variant|?|?|?|N/a|
-|[Portrait-Accurate Alex (CP)](https://www.nexusmods.com/stardewvalley/mods/349)|?|author|Vanilla|Alex|variant|?|?|?|N/a|
-|[Baechu-Style Sprites (Sam Sebastian Emily Shane Kent Penny Maru Elliott)](https://www.nexusmods.com/stardewvalley/mods/9016)|version|author|parent|npc|variant|?|?|?|N/a|
-|[Velverette's Anime Portrait and Sprite Mod](https://www.nexusmods.com/stardewvalley/mods/645)|version|author|parent|npc|variant|?|?|?|N/a|
-|[Emily - Sprites Remastered](https://www.nexusmods.com/stardewvalley/mods/1551)|version|author|parent|npc|variant|?|?|?|N/a|
-|[Sebastian - New Hair and Moto Jacket](https://www.nexusmods.com/stardewvalley/mods/877)|version|author|parent|npc|variant|?|?|?|N/a|
-|[Chaekal and Rizum's Wizard Sprite - SVE](https://www.nexusmods.com/stardewvalley/mods/9774)|version|author|parent|npc|variant|?|?|?|N/a|
+|[Baechu-Style Sprites (Sam Sebastian Emily Shane Kent Penny Maru Elliott)]
 |[Isla Reimagined](https://www.nexusmods.com/stardewvalley/mods/8720)|version|author|Isla|npc|variant|?|?|?|N/a|
-|[mod](link)|version|author|parent|npc|variant|?|?|?|N/a|
-|[mod](link)|version|author|parent|npc|variant|?|?|?|N/a|
-|[mod](link)|version|author|parent|npc|variant|?|?|?|N/a|
-|[mod](link)|version|author|parent|npc|variant|?|?|?|N/a|
 
 ## Slightly Cuter Character Sprites
 |Mod|Version|Author|Parent Mod|NPC|Working?|Fix|Date Tested|Notes|
