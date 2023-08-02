@@ -98,7 +98,15 @@ See the [Lizzie's Mods for Stardew Valley Wiki](https://www.stoffton.com/index.p
 |[Adventurer's Guild Expanded](https://www.nexusmods.com/stardewvalley/mods/12102)|?|SUPERT|Gabriel|?|?|?|?|
 |[Adventurer's Guild Expanded](https://www.nexusmods.com/stardewvalley/mods/12102)|?|SUPERT|Zinnia|?|?|?|?|
 |[Shiko - New Custom NPC](https://www.nexusmods.com/stardewvalley/mods/3732)|?|Papaya|Shiko|?|?|?|?|
-|[Looking For Love](https://www.nexusmods.com/stardewvalley/mods/10206)|?|?|?|?|?|?|?|
+|[Looking For Love](https://www.nexusmods.com/stardewvalley/mods/10206)|?|foggywizard|Clint|?|?|?|Modded romanceable version of Clint|
+|[Looking For Love](https://www.nexusmods.com/stardewvalley/mods/10206)|?|foggywizard|Gus|?|?|?|Modded romanceable version of Gus|
+|[Looking For Love](https://www.nexusmods.com/stardewvalley/mods/10206)|?|foggywizard|Lewis|?|?|?|Modded romanceable version of Lewis|
+|[Looking For Love](https://www.nexusmods.com/stardewvalley/mods/10206)|?|foggywizard|Linus|?|?|?|Modded romanceable version of Linus|
+|[Looking For Love](https://www.nexusmods.com/stardewvalley/mods/10206)|?|foggywizard|Marnie|?|?|?|Modded romanceable version of Marnie|
+|[Looking For Love](https://www.nexusmods.com/stardewvalley/mods/10206)|?|foggywizard|Pam|?|?|?|Modded romanceable version of Pam|
+|[Looking For Love](https://www.nexusmods.com/stardewvalley/mods/10206)|?|foggywizard|Sandy|?|?|?|Modded romanceable version of Sandy|
+|[Looking For Love](https://www.nexusmods.com/stardewvalley/mods/10206)|?|foggywizard|Willy|?|?|?|Modded romanceable version of Willy|
+|[Looking For Love](https://www.nexusmods.com/stardewvalley/mods/10206)|?|foggywizard|Wizard|?|?|?|Modded romanceable version of the Wizard|
 |[The Robin Romance Mod](https://www.nexusmods.com/stardewvalley/mods/3239)|?|?|Robin|?|?|?|Modded romanceable version of Robin|
 |[Lucikiel - New Custom NPC (King's Raid)](https://www.nexusmods.com/stardewvalley/mods/6307)|?|?|Lucikiel|?|?|?|?|
 |[Ran's Harvest Goddess](https://www.nexusmods.com/stardewvalley/mods/2969)|?|Ran|Harvest Goddess|?|?|?|?|
