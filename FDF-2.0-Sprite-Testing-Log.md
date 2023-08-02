@@ -48,8 +48,8 @@ See the [Ridgeside Village Wiki](https://ridgeside.fandom.com/wiki/Ridgeside_Vil
 |---|---|---|---|---|---|---|---|
 |[East Scarp](https://www.nexusmods.com/stardewvalley/mods/5787)|2.3.6|Lemurkat & Kdau|Aideen|True|N/a|01/08/2023|N/a|
 |[East Scarp](https://www.nexusmods.com/stardewvalley/mods/5787)|2.3.6|Lemurkat & Kdau|Kataryna|False|N/a|01/08/2023|Missing main event spawn co-ordinates; locked datable behind storyline|
-|[Never Ending Adventure - NPC Mateo](https://www.nexusmods.com/stardewvalley/mods/12369)|1.7.0|FellowClown|Barron|True|N/a|01/08/2023|N/a|
-|[Travelling Dreamer](https://www.nexusmods.com/stardewvalley/mods/15881)|1.9.4|DestyNova|Mateo|?|?|?|Locked datable behind storyline|
+|[Travelling Dreamer](https://www.nexusmods.com/stardewvalley/mods/15881)|1.7.0|FellowClown|Barron|True|N/a|01/08/2023|N/a|
+|[Never Ending Adventure - NPC Mateo](https://www.nexusmods.com/stardewvalley/mods/12369)|1.9.4|DestyNova|Mateo|?|?|?|Locked datable behind storyline|
 |[Always Raining in the Valley - Custom NPCs for East Scarp](https://www.nexusmods.com/stardewvalley/mods/9999)|1.0.3|Himetarts|Sterling|True|N/a|01/08/2023|N/a|
 |[Juliet and Jessie the Joja Clerks](https://www.nexusmods.com/stardewvalley/mods/6398)|1.4.10|Lemurkat|Juliet|True|N/a|01/08/2023|N/a|
 |[Tristan](https://www.nexusmods.com/stardewvalley/mods/6675)|1.3.4|Lemurkat|Tristan|?|?|?|Locked datable behind storyline|
