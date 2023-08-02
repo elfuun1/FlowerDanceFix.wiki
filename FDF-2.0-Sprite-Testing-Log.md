@@ -95,7 +95,8 @@ See the [Lizzie's Mods for Stardew Valley Wiki](https://www.stoffton.com/index.p
 |[Wilford - New Custom NPC](https://www.nexusmods.com/stardewvalley/mods/7313)|?|?|Wilford|?|?|?|?|
 |[Custom NPC - OpenFire](https://www.nexusmods.com/stardewvalley/mods/7078)|?|?|OpenFire|?|?|?|?|
 |[Delores - Custom NPC](https://www.nexusmods.com/stardewvalley/mods/5510)|?|?|Delores|?|?|?|?|
-|[Adventurer's Guild Expanded](https://www.nexusmods.com/stardewvalley/mods/12102)|?|?|?|?|?|?|?|
+|[Adventurer's Guild Expanded](https://www.nexusmods.com/stardewvalley/mods/12102)|?|SUPERT|Gabriel|?|?|?|?|
+|[Adventurer's Guild Expanded](https://www.nexusmods.com/stardewvalley/mods/12102)|?|SUPERT|Zinnia|?|?|?|?|
 |[Shiko - New Custom NPC](https://www.nexusmods.com/stardewvalley/mods/3732)|?|Papaya|Shiko|?|?|?|?|
 |[Looking For Love](https://www.nexusmods.com/stardewvalley/mods/10206)|?|?|?|?|?|?|?|
 |[The Robin Romance Mod](https://www.nexusmods.com/stardewvalley/mods/3239)|?|?|Robin|?|?|?|Modded romanceable version of Robin|
@@ -103,11 +104,12 @@ See the [Lizzie's Mods for Stardew Valley Wiki](https://www.stoffton.com/index.p
 |[Ran's Harvest Goddess](https://www.nexusmods.com/stardewvalley/mods/2969)|?|?|?|?|?|?|?|
 |[Paul the Optometrist - a New NPC](https://www.nexusmods.com/stardewvalley/mods/3414)|?|?|Paul|?|?|?|?|
 |[Razolyn the Magnificent - Now Marriageable- Wizard Replacement](https://www.nexusmods.com/stardewvalley/mods/2898)|?|?|Razolyn|?|?|?|Modded romanceable female version of the Wizard|
-|[Custom NPC - Riley](https://www.nexusmods.com/stardewvalley/mods/5811)|?|?|Riley|?|?|?|?|
+|[Custom NPC - Riley](https://www.nexusmods.com/stardewvalley/mods/5811)|?|SG|Riley|?|?|?|?|
 |[The Twlight Traveller-Custom NPC (API)](https://www.nexusmods.com/stardewvalley/mods/8158)|?|?|?|?|?|?|?|
 |[Isla - Custom NPC](https://www.nexusmods.com/stardewvalley/mods/6931)|?|?|Isla|?|?|?|?|
 |[Custom NPC Carnelian](https://www.nexusmods.com/stardewvalley/mods/7201)|?|?|Carnelian|?|?|?|?|
-|[The Stray Catfe - BETA](https://www.nexusmods.com/stardewvalley/mods/5533)|?|?|?|?|?|?|?|
+|[The Stray Catfe - BETA](https://www.nexusmods.com/stardewvalley/mods/5533)|?|alistairweekend|Tabitha|?|?|?|?|
+|[The Stray Catfe - BETA](https://www.nexusmods.com/stardewvalley/mods/5533)|?|alistairweekend|Theo|?|?|?|?|
 |[New NPC Mona](https://www.nexusmods.com/stardewvalley/mods/3244)|?|?|Mona|?|?|?|?|
 |[NPC Figg](https://www.nexusmods.com/stardewvalley/mods/6819)|?|?|Figg|?|?|?|?|
 |[New NPC Rydell](https://www.nexusmods.com/stardewvalley/mods/7234)|?|?|Rydell|?|?|?|?|
