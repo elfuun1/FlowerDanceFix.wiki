@@ -101,7 +101,7 @@ See the [Lizzie's Mods for Stardew Valley Wiki](https://www.stoffton.com/index.p
 |[Looking For Love](https://www.nexusmods.com/stardewvalley/mods/10206)|?|?|?|?|?|?|?|
 |[The Robin Romance Mod](https://www.nexusmods.com/stardewvalley/mods/3239)|?|?|Robin|?|?|?|Modded romanceable version of Robin|
 |[Lucikiel - New Custom NPC (King's Raid)](https://www.nexusmods.com/stardewvalley/mods/6307)|?|?|Lucikiel|?|?|?|?|
-|[Ran's Harvest Goddess](https://www.nexusmods.com/stardewvalley/mods/2969)|?|?|?|?|?|?|?|
+|[Ran's Harvest Goddess](https://www.nexusmods.com/stardewvalley/mods/2969)|?|Ran|Harvest Goddess|?|?|?|?|
 |[Paul the Optometrist - a New NPC](https://www.nexusmods.com/stardewvalley/mods/3414)|?|?|Paul|?|?|?|?|
 |[Razolyn the Magnificent - Now Marriageable- Wizard Replacement](https://www.nexusmods.com/stardewvalley/mods/2898)|?|?|Razolyn|?|?|?|Modded romanceable female version of the Wizard|
 |[Custom NPC - Riley](https://www.nexusmods.com/stardewvalley/mods/5811)|?|SG|Riley|?|?|?|?|
@@ -116,7 +116,7 @@ See the [Lizzie's Mods for Stardew Valley Wiki](https://www.stoffton.com/index.p
 |[Clint Marriage Mod (Compatible with SVE)](https://www.nexusmods.com/stardewvalley/mods/4230)|?|?|Clint|?|?|?|Modded romanceable version of Clint|
 |[Matthew - Custom NPC](https://www.nexusmods.com/stardewvalley/mods/9764)|?|?|Matthew|?|?|?|?|
 |[Sable - New Custom NPC](https://www.nexusmods.com/stardewvalley/mods/12533)|?|?|Sable|?|?|?|?|
-|[Toshinori Yagi - All Might - NPC - Hero Academia](https://www.nexusmods.com/stardewvalley/mods/6617)|?|?|?|?|?|?|?|
+|[Toshinori Yagi - All Might - NPC - Hero Academia](https://www.nexusmods.com/stardewvalley/mods/6617)|?|Fuzzy Mittens, AeolianMode, Dylawa|Toshinori|?|?|?|?|
 |[Custom npc John](https://www.nexusmods.com/stardewvalley/mods/4500)|?|FellowClown|John|?|?|?|?|
 |[Custom Npc Nikolai](https://www.nexusmods.com/stardewvalley/mods/4882)|?|FellowClown|Nikolai|?|?|?|?|
 |[sy_mokarin Dateable (and marry) Caroline](https://www.nexusmods.com/stardewvalley/mods/15532)|?|?|Caroline|?|?|?|Modded romanceable version of Caroline|
