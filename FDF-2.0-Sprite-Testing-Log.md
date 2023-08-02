@@ -83,40 +83,42 @@ See the [Lizzie's Mods for Stardew Valley Wiki](https://www.stoffton.com/index.p
 |[Lunna - Astray in Stardew Valley](https://www.nexusmods.com/stardewvalley/mods/6626)|3.4.10|Rafseazz|Bianka|?|?|?|N/a|
 |[Lunna - Astray in Stardew Valley](https://www.nexusmods.com/stardewvalley/mods/6626)|3.4.10|Rafseazz|Raphael|?|?|?|N/a|
 |[Ancient History - A Museum Expansion mod](https://www.nexusmods.com/stardewvalley/mods/6027)|?|?|?|?|?|?|?|
-|[Boarding House and Bus Stop Extension](https://www.nexusmods.com/stardewvalley/mods/4120/)|?|?|?|?|?|?|?|
-|[Jade NPC](https://www.nexusmods.com/stardewvalley/mods/5559)|?|?|?|?|?|?|?|
-|[Datable Jodi](https://www.nexusmods.com/stardewvalley/mods/7721)|?|?|?|?|?|?|?|
-|[Custom NPC - Belos](https://www.nexusmods.com/stardewvalley/mods/6679)|?|?|?|?|?|?|?|
-|[Wilford - New Custom NPC](https://www.nexusmods.com/stardewvalley/mods/7313)|?|?|?|?|?|?|?|
-|[Custom NPC - OpenFire](https://www.nexusmods.com/stardewvalley/mods/7078)|?|?|?|?|?|?|?|
-|[College Boy Mike - Custom NPC](https://www.nexusmods.com/stardewvalley/mods/6288)|?|?|?|?|?|?|?|
-|[Delores - Custom NPC](https://www.nexusmods.com/stardewvalley/mods/5510)|?|?|?|?|?|?|?|
+|[Boarding House and Bus Stop Extension](https://www.nexusmods.com/stardewvalley/mods/4120/)|?|TrentXV|Greg|?|?|?|N/a|
+|[Boarding House and Bus Stop Extension](https://www.nexusmods.com/stardewvalley/mods/4120/)|?|TrentXV|Sheila|?|?|?|N/a|
+|[Jade NPC](https://www.nexusmods.com/stardewvalley/mods/5559)|?|Malic|Jade|?|?|?|N/a|
+|[Sorren - Original NPC](https://www.nexusmods.com/stardewvalley/mods/4040)|?|annachibi|Sorren|?|?|?|N/a|
+|[College Boy Mike - Custom NPC](https://www.nexusmods.com/stardewvalley/mods/6288)|?|SYS|Mike|?|?|?|N/a|
+|[Custom NPC - Roronoa Zoro](https://www.nexusmods.com/stardewvalley/mods/6316)|?|EmpressKimi|Zoro|?|?|?|N/a|
+|[Custom NPC - Kim Jyeul](https://www.nexusmods.com/stardewvalley/mods/6486)|?|ilyAoiMiyake + Others|Kim|?|?|?|N/a|
+|[Datable Jodi](https://www.nexusmods.com/stardewvalley/mods/7721)|?|?|Jodi|?|?|?|Modded romanceable version of Jodi|
+|[Custom NPC - Belos](https://www.nexusmods.com/stardewvalley/mods/6679)|?|?|Belos|?|?|?|?|
+|[Wilford - New Custom NPC](https://www.nexusmods.com/stardewvalley/mods/7313)|?|?|Wilford|?|?|?|?|
+|[Custom NPC - OpenFire](https://www.nexusmods.com/stardewvalley/mods/7078)|?|?|OpenFire|?|?|?|?|
+|[Delores - Custom NPC](https://www.nexusmods.com/stardewvalley/mods/5510)|?|?|Delores|?|?|?|?|
 |[Adventurer's Guild Expanded](https://www.nexusmods.com/stardewvalley/mods/12102)|?|?|?|?|?|?|?|
-|[Shiko - New Custom NPC](https://www.nexusmods.com/stardewvalley/mods/3732)|?|?|?|?|?|?|?|
+|[Shiko - New Custom NPC](https://www.nexusmods.com/stardewvalley/mods/3732)|?|Papaya|Shiko|?|?|?|?|
 |[Looking For Love](https://www.nexusmods.com/stardewvalley/mods/10206)|?|?|?|?|?|?|?|
-|[The Robin Romance Mod](https://www.nexusmods.com/stardewvalley/mods/3239)|?|?|?|?|?|?|?|
-|[Lucikiel - New Custom NPC (King's Raid)](https://www.nexusmods.com/stardewvalley/mods/6307)|?|?|?|?|?|?|?|
-|[Sorren - Original NPC](https://www.nexusmods.com/stardewvalley/mods/4040)|?|?|?|?|?|?|?|
+|[The Robin Romance Mod](https://www.nexusmods.com/stardewvalley/mods/3239)|?|?|Robin|?|?|?|Modded romanceable version of Robin|
+|[Lucikiel - New Custom NPC (King's Raid)](https://www.nexusmods.com/stardewvalley/mods/6307)|?|?|Lucikiel|?|?|?|?|
 |[Ran's Harvest Goddess](https://www.nexusmods.com/stardewvalley/mods/2969)|?|?|?|?|?|?|?|
-|[Paul the Optometrist - a New NPC](https://www.nexusmods.com/stardewvalley/mods/3414)|?|?|?|?|?|?|?|
-|[Razolyn the Magnificent - Now Marriageable- Wizard Replacement](https://www.nexusmods.com/stardewvalley/mods/2898)|?|?|?|?|?|?|?|
-|[Custom NPC - Riley](https://www.nexusmods.com/stardewvalley/mods/5811)|?|?|?|?|?|?|?|
+|[Paul the Optometrist - a New NPC](https://www.nexusmods.com/stardewvalley/mods/3414)|?|?|Paul|?|?|?|?|
+|[Razolyn the Magnificent - Now Marriageable- Wizard Replacement](https://www.nexusmods.com/stardewvalley/mods/2898)|?|?|Razolyn|?|?|?|Modded romanceable female version of the Wizard|
+|[Custom NPC - Riley](https://www.nexusmods.com/stardewvalley/mods/5811)|?|?|Riley|?|?|?|?|
 |[The Twlight Traveller-Custom NPC (API)](https://www.nexusmods.com/stardewvalley/mods/8158)|?|?|?|?|?|?|?|
-|[Isla - Custom NPC](https://www.nexusmods.com/stardewvalley/mods/6931)|?|?|?|?|?|?|?|
-|[Custom NPC Carnelian](https://www.nexusmods.com/stardewvalley/mods/7201)|?|?|?|?|?|?|?|
+|[Isla - Custom NPC](https://www.nexusmods.com/stardewvalley/mods/6931)|?|?|Isla|?|?|?|?|
+|[Custom NPC Carnelian](https://www.nexusmods.com/stardewvalley/mods/7201)|?|?|Carnelian|?|?|?|?|
 |[The Stray Catfe - BETA](https://www.nexusmods.com/stardewvalley/mods/5533)|?|?|?|?|?|?|?|
-|[New NPC Mona](https://www.nexusmods.com/stardewvalley/mods/3244)|?|?|?|?|?|?|?|
-|[NPC Figg](https://www.nexusmods.com/stardewvalley/mods/6819)|?|?|?|?|?|?|?|
-|[New NPC Rydell](https://www.nexusmods.com/stardewvalley/mods/7234)|?|?|?|?|?|?|?|
-|[Clint Marriage Mod (Compatible with SVE)](https://www.nexusmods.com/stardewvalley/mods/4230)|?|?|?|?|?|?|?|
-|[Matthew - Custom NPC](https://www.nexusmods.com/stardewvalley/mods/9764)|?|?|?|?|?|?|?|
-|[Sable - New Custom NPC](https://www.nexusmods.com/stardewvalley/mods/12533)|?|?|?|?|?|?|?|
+|[New NPC Mona](https://www.nexusmods.com/stardewvalley/mods/3244)|?|?|Mona|?|?|?|?|
+|[NPC Figg](https://www.nexusmods.com/stardewvalley/mods/6819)|?|?|Figg|?|?|?|?|
+|[New NPC Rydell](https://www.nexusmods.com/stardewvalley/mods/7234)|?|?|Rydell|?|?|?|?|
+|[Clint Marriage Mod (Compatible with SVE)](https://www.nexusmods.com/stardewvalley/mods/4230)|?|?|Clint|?|?|?|Modded romanceable version of Clint|
+|[Matthew - Custom NPC](https://www.nexusmods.com/stardewvalley/mods/9764)|?|?|Matthew|?|?|?|?|
+|[Sable - New Custom NPC](https://www.nexusmods.com/stardewvalley/mods/12533)|?|?|Sable|?|?|?|?|
 |[Toshinori Yagi - All Might - NPC - Hero Academia](https://www.nexusmods.com/stardewvalley/mods/6617)|?|?|?|?|?|?|?|
-|[Custom npc John](https://www.nexusmods.com/stardewvalley/mods/4500)|?|?|?|?|?|?|?|
-|[Custom Npc Nikolai](https://www.nexusmods.com/stardewvalley/mods/4882)|?|?|?|?|?|?|?|
-|[sy_mokarin Dateable (and marry) Caroline](https://www.nexusmods.com/stardewvalley/mods/15532)|?|?|?|?|?|?|?|
+|[Custom npc John](https://www.nexusmods.com/stardewvalley/mods/4500)|?|FellowClown|John|?|?|?|?|
+|[Custom Npc Nikolai](https://www.nexusmods.com/stardewvalley/mods/4882)|?|FellowClown|Nikolai|?|?|?|?|
+|[sy_mokarin Dateable (and marry) Caroline](https://www.nexusmods.com/stardewvalley/mods/15532)|?|?|Caroline|?|?|?|Modded romanceable version of Caroline|
 |[Custom NPC - Thurstan](https://www.nexusmods.com/stardewvalley/mods/12462)|?|?|?|?|?|?|?|
-|[Custom NPC - Roronoa Zoro](https://www.nexusmods.com/stardewvalley/mods/6316)|?|?|?|?|?|?|?|
 
 # Custom Sprites
 
